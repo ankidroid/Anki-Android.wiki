@@ -70,6 +70,8 @@ CREATE TABLE cards (
      --   review: days since the collection's creation time
     ivl             integer not null,
       -- interval (used in SRS algorithm). Negative = seconds, positive = days
+      -- v2 scheduler used seconds for (re)learning cards and days for review cards
+      -- v3 scheduler uses seconds only for intraday (re)learning cards and days for interday (re)learning cards and review cards
     factor          integer not null,
       -- The ease factor of the card in permille (parts per thousand). If the ease factor is 2500, the card’s interval will be multiplied by 2.5 the next time you press Good.
     reps            integer not null,
