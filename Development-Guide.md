@@ -273,6 +273,24 @@ gradlew.bat assembleDebug
 An apk file signed with a standard "debug" key will be generated named `"AnkiDroid-debug.apk"` in:
 `%AnkiDroidRoot%/AnkiDroid/build/outputs/apk/`
 
+## Continuous Integration
+
+Our GitHub Actions workflows are defined in: https://github.com/ankidroid/Anki-Android/tree/main/.github/workflows
+
+And accessible: https://github.com/ankidroid/Anki-Android/actions
+
+### Debugging hanging unit tests (`output.bin`)
+
+Our JUnit Tests output a `logcat-{platform}-1` artifact on failure. If the build times out, this will only contain an `output.bin` file
+
+To find the flaky test, install `ripgrep` if required, and execute:
+
+```bash
+strings output.bin | rg '(\-\- .*)' -or '$1' | cut -c 14- | sort | uniq -u
+```
+
+The name of the hung test will be output: `test "test_AddNewTag_newHierarchicalTag_willUniformHierarchicalTag"`
+
 ## Adding translations
 
 AnkiDroid uses [string resources](https://developer.android.com/guide/topics/resources/string-resource) for all translatable strings. These are managed by a platform called [CrowdIn](https://crowdin.com/project/ankidroid) and [Pontoon](https://i18n.ankiweb.net/)
