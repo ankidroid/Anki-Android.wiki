@@ -32,7 +32,7 @@ This means that we now have money available to pay for either one-off bug fixes 
 
 ## Abuse policy / insufficient evidence
 
-Occasionally, for a variety of reasons, we get claims that are either not supported by evidence or are inflated compared to similar claims for similar work. This is unfortunate, as we like to promote a sense of trust amongst all people volunteering their time for AnkiDroid, either as new contributors just getting started or long-time contributors that may be approving expenses.
+Occasionally, for a variety of reasons, we get claims that are not supported by evidence of the work completed. This is unfortunate, as we like to promote a sense of trust amongst all people volunteering their time for AnkiDroid, either as new contributors just getting started or long-time contributors that may be approving expenses.
 
 If this happens, your expense will be rejected.
 
