@@ -30,6 +30,19 @@ This means that we now have money available to pay for either one-off bug fixes 
 
 **Please be flexible with us as we do that invoice adjustment process and please please do not think of the first amount as a final amount, you might be disappointed afterwards if we have to adjust it, which would be a shame since getting any money from open source work is a real bonus.**
 
+## Abuse policy / insufficient evidence
+
+Occasionally, for a variety of reasons, we get claims that are either not supported by evidence or are inflated compared to similar claims for similar work. This is unfortunate, as we like to promote a sense of trust amongst all people volunteering their time for AnkiDroid, either as new contributors just getting started or long-time contributors that may be approving expenses.
+
+If this happens, your expense will be rejected.
+
+The first time this happens, we welcome you to adjust the expense while providing supporting evidence, and reopen it.
+
+The second time this happens, approvers reserve the right to leave the expense closed and unpaid, or adjust the expense at the approver's discretion.
+
+If this happens more than twice, the approver may ban the expense submitter from submitting any further expense, at the approver's discretion.
+
+This is not a portion of the policy we want to exercise much if at all. Please support your expense with sufficient documentation. Thank you!
 
 ## Questions?
 
