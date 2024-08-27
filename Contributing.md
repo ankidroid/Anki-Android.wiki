@@ -40,32 +40,6 @@ To take screenshots for several languages, you can switch the AnkiDroid UI langu
   * Follow us on [Twitter](https://twitter.com/#!/AnkiDroid) and [Facebook](http://www.facebook.com/AnkiDroid).
   * Here is a **[list of tasks](https://github.com/ankidroid/Anki-Android/issues?q=is%3Aopen+is%3Aissue+label%3ANondeveloper)** that can be done by people who can't code.
 
-# Sponsor development
-In case you are willing to pay money for a feature or fix to be implemented, here is how you can do it:
-
-* Find the issue in the [issue tracker](https://github.com/ankidroid/Anki-Android/issues), or create a new issue if it does not exist yet. 
-
-* Add as many details as you can, describe how it could work, draw a prototype on paper, etc.
-
-* Post a comment asking "If I provide a good quality patch for this feature, will it be merged?" and wait for our answer.
-
-* Choose someone to do the job. Use any crowdsourcing platform you trust (for example [bountysource](https://www.bountysource.com/)), or a developer friend, or a software company. Make sure they know Android and Git.
-
-* Reach an agreement with the developer:
-
-* Agree with the developer on the conditions, defining exactly what they must implement.
-
-* Insist that produced source code must be released as Open Source (not doing so would be a breach of the GNU-GPLv3 license). A common error would be to ask only for the binary APK (which will quickly get out-of-date and incompatible)
-
-If possible, make it a condition that produced source code must be merged by us before total payment. Or make it half/half. If the issue is Enhancement-Critical or Defect-High or Defect-Critical, then the developer can be assured that we will merge it fast, if the code is good enough.
-
-Propose to become a tester if they need. Giving your feedback early could help. Be sure to test on different devices and in different scenarios.
-
-Summary of the workflow:
-
-<a href='http://i.stack.imgur.com/EdSXK.png'><img src='http://i.stack.imgur.com/EdSXK.png' /></a>
-
-
 # Crash reporting system
 It's sometimes possible for core and non-core developers to help with troubleshooting an error by looking at crash reports. You can [find Crash Reports details here](https://github.com/ankidroid/Anki-Android/wiki/Crash-Reports)
 <br>
