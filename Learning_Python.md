@@ -1,0 +1,1 @@
+I just started learning Python programming language and I want to use AnkiDriod to track my learning extents 
