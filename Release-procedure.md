@@ -47,7 +47,7 @@ After running the release script, for public releases only, there should be a ne
 1. Make the branch, for example if you want `release-2.14` you do a `git co -b release-2.14`
    1. If the build.gradle has not been switched to beta yet, edit `AnkiDroid/build.gradle` to switch the version from alphaNN to `beta0`, [like this](https://github.com/ankidroid/Anki-Android/commit/7925e065ede4312ec795819a44fa9bea9cf12ce3) (the release script will handle taking it from `0` to `1` on the first run)
    1. If the build.gradle has already been switched to beta, then after you push the branch you must switch main to alpha numbering on the next version, and switch it back to the alpha track for play release, or the alpha builds will overwrite the beta ones
-1. Push the changes (for example if you are making `release-2.14` - `git push --set-upstream origin release-2.13`)
+1. Push the changes (for example if you are making `release-2.14` - `git push --set-upstream origin release-2.14`)
 1. Now follow the "Publishing new versions" section here, but select the new branch you just pushed
 1. The first beta usually goes to the Google Play Store alpha testing group. Later (after the first beta survives alpha testing and you manually promote to beta) when you want to publish it automatically to the beta channel, you need to change the appropriate line to be beta instead of alpha: https://github.com/ankidroid/Anki-Android/blob/aa61add0360596ca3e0cbf967a652496aee1be49/AnkiDroid/build.gradle#L183
 
