@@ -1,6 +1,6 @@
 AnkiDroid's translations are sourced from either AnkiDroid or Anki Desktop. 
 
-Let's say you want to fix the Russian text: `Отказаться от введенных данных?`
+**Example:** You want to fix the Russian text: `Отказаться от введенных данных?`
 
 ## Find where to report the issue
 
