@@ -1,1 +1,0 @@
-Good afternoon, the program does not allow me to add new cards that are in the deck to the training session. This often happens with new decks downloaded from the server.
