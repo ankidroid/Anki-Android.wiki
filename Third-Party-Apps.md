@@ -42,6 +42,9 @@ App with a learner-friendly interface to Swedish and Danish dictionaries. It als
 
 An integrated Chinese English dictionary/document reader/flashcard system with fullscreen handwriting input and live camera-based character lookups. Flashcards can be added directly into AnkiDroid and the Note type and field mappings are customizable.
 
+### [PronKi](https://github.com/warleysr/pronki)
+PronKi is an Android app that allows you to practice your pronunciation using your AnkiDroid flashcards. It also has other features that can be helpful on your language learning journey! 
+
 ### [Smart Book](https://play.google.com/store/apps/details?id=com.kursx.smartbook)
 
 An app that allows you to read books in any foreign language. It provides the ability to translate any word in one click. It supports automatic synchronization of saved words with AnkiDroid.
