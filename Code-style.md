@@ -143,7 +143,7 @@ class MySingletonClass {
     android:layout_height="wrap_content"                             android:layout_height="wrap_content"
     />                                                               />
 ```
-### Activiy names can have Activity like a suffix.
+### Activity names can have Activity like a suffix.
 ```java
 public class ExampleActivity extends Activity {
     ...
