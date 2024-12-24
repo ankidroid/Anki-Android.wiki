@@ -1,6 +1,19 @@
 > [!IMPORTANT]  
 > Google Summer of Code 2024 Applications are now closed
 
+## Selected Candidates
+
+All 3 selected candidates were successful in their GSoC projects, and their work was released publicly in [AnkiDroid 2.19](https://ankidroid.org/changelog.html#_version_2_19_1_20241031)
+
+* [Additional Widgets](https://github.com/xenonnn4w/GSoC-Report/blob/main/README.md)
+  * GitHub: [xenonnn4w](https://github.com/xenonnn4w)
+* [Instant Add Note Editor & Multimedia UI/UX](https://github.com/criticalAY/GSoC-Report/blob/main/README.md)
+  * GitHub: [criticalAY](https://github.com/criticalAY)
+* [Tablet & Chromebook UI](https://github.com/SanjaySargam/GSoC-Report/blob/main/README.md)
+  * GitHub: [SanjaySargam](https://github.com/SanjaySargam) 
+ 
+If you're on GitHub, give them a follow!
+
 ## Honorable Mentions
 
 Every year, we receive a large number of extremely high quality Google Summer of Code applications. Due to organizational and operational constraints, we are unable to select all candidates. AnkiDroid's mentors felt the following applications were of exceptional quality in their written proposals, and/or the code submissions made to AnkiDroid during the application period.
