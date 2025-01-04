@@ -25,10 +25,7 @@ This means that we now have money available to pay for either one-off bug fixes 
      - **GitHub**: They have confirmed that a github link to your merged PRs for the period is sufficient, examples:
         -  https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+merged%3A2024-04-01..2024-04-30+author%3Adavid-allison+
         -  https://github.com/mikehardy?from=2023-08-01&to=2023-08-31&org=ankidroid&year_list=1     
-     - **Crowdin**: include a screenshot taken from https://crowdin.com/project/ankidroid/activity-stream where you filter for your userid and the time period in question (select time filter of last 30 days then re-filter to the month in question to do it quickly...)
-        -  We pay $0.10/word for Crowdin translations, which is comparable to translation rates in the open market. Here is an example query that shows the format you can use to substantiate the work when making a claim, if you substitute the correct user and dates: https://crowdin.com/project/ankidroid/activity-stream
-        -  Translation work is capped at a maximum of $100/month for translation work to make sure lots of people can participate
-3. We will look at all the expenses, and we will adjust them once we know *all* the invoices for the month so we pay out a total amount of 10% of our current balance + $1,300, then we will approve them. OpenCollective (the company) indicates they do transfers twice a week for approved invoices.
+     - **Crowdin**: As-of 2025, AnkiDroid is no longer accepting invoices for Crowdin translations.
 
 **Please be flexible with us as we do that invoice adjustment process and please please do not think of the first amount as a final amount, you might be disappointed afterwards if we have to adjust it, which would be a shame since getting any money from open source work is a real bonus.**
 
