@@ -17,6 +17,10 @@ This means that we now have money available to pay for either one-off bug fixes 
 
 ## How to get paid
 
+> [!NOTE]  
+> As-of January 2025, AnkiDroid is no longer accepting invoices from new contributors  
+> It is our intention to move to an invite-only process in the near future
+
 1. At the end of the month, go to [our OpenCollective expense form](https://opencollective.com/ankidroid/expenses/new) and follow their process to file an expense.
 2. We never know what the total we can pay on any invoice will be in advance. As mentioned in "sustainable" above, we are trying to distribute about 10% of the total balance each month but we are just guessing right now. Your expense should:
    1. **Include all your hours**, but limit your actual expense to a maximum of 20 hours claimed working on AnkiDroid, with an initial rate of 10USD/hour for those hours, making a maximum expense claim of 200USD, but with the total hour information available
