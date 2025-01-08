@@ -82,9 +82,6 @@ If you want to create your own feature, please post a feature request [via an is
 # Source code
 First, register here on GitHub, and follow the [instructions](https://help.github.com/articles/fork-a-repo/) on GitHub on the Anki-Android repository to fork and clone the code. If you want to be notified about each new improvement/bugfix, please subscribe to the [commits feed for the main branch](https://github.com/ankidroid/Anki-Android/commits/main.atom).
 
-To ensure that users do not update the dependency or the Gradle plugin on their own, you can provide clear instructions and guidance in your documentation. Here's a revised version of your instructions that emphasizes this point:
-
----
 ## Android Studio
 
 The next step is to install [Android Studio and the Android SDK](https://developer.android.com/sdk/index.html). Open Android Studio and choose "Open Project," then select the folder where you earlier cloned the Github repository (we will refer to this folder as `%AnkiDroidRoot%`).
