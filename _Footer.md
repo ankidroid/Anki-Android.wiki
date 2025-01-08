@@ -1,0 +1,1 @@
+**Help us make AnkiDroid better**: [Sponsor AnkiDroid on GitHub Sponsors 💜](https://github.com/sponsors/ankidroid/)
