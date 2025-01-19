@@ -1,1 +1,0 @@
-Salom menda yaxshi ishlamayapti
