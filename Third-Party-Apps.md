@@ -1,0 +1,58 @@
+### [Aedict3 Japanese Dictionary](https://play.google.com/store/apps/details?id=sk.baka.aedict3)
+
+Offline English Japanese dictionary that uses Jim Breen's JMDict (upgraded EDict)/KanjiDic2/WWWJDIC data along with data from the Tatoeba project. It has an AnkiDroid export feature.
+
+### [Akebi Japanese Dictionary](https://play.google.com/store/apps/details?id=com.craxic.akebifree)
+
+Free Japanese dictionary app that works offline and ad-free. It features independent handwriting recognition and a database with 320k+ example sentences, 200k+ words and 6k+ Kanji. Word lists, Kanji stroke order diagrams, Conjugations and more are available. Words and Kanji can be sent to an AnkiDroid deck of your choice, fields and tags can also be preset.
+
+### [AnkiConnect Android](https://github.com/KamWithK/AnkiconnectAndroid)
+
+Unofficial [AnkiConnect](https://git.foosoft.net/alex/anki-connect) support for Android. Allows web browser addons to interact with AnkiDroid via a HTTP API (e.g. [Yomitan](https://yomitan.wiki/) is supported on the Kiwi Browser and Firefox)
+
+### [AnkiDroid Companion](https://github.com/unalkalkan/AnkiDroid-Companion)
+
+Extension app designed to enhance AnkiDroid's functionality. It currently offers convenient access to AnkiDroid's Card Practicing feature via permanent notifications with no need to open the app itself. It's planned to add home screen and lock screen widgets to practice cards.
+
+### [Hanping Chinese Dictionary Pro](https://play.google.com/store/apps/details?id=com.embermitre.hanping.app.pro)
+
+Look up Mandarin Chinese words offline using English, Pinyin or Chinese characters (Hanzi) in a clean, intuitive, yet powerful interface. AnkiDroid Flashcards support (bulk export as well as auto-export when word is starred).
+
+### [Hanping Cantonese Dictionary](https://play.google.com/store/apps/details?id=com.embermitre.hanping.cantodict.app.pro)
+
+Cantonese dictionary with AnkiDroid Flashcards support (bulk export as well as auto-export when word is starred) for studying using Anki flashcards.
+
+### [Japanese Kanji Study](https://play.google.com/store/apps/details?id=com.mindtwisted.kanjistudy)
+
+App focused on learning kanji. You can study with flashcards, customizable quizzes, and writing challenges. The AnkiDroid integration allows you to export well-formatted cards for words and sentences to any of your decks. Exported word cards also include a link back to that entry within the app.
+
+### [jidoujisho](https://github.com/lrorpilla/jidoujisho)
+
+A video player, reading aid, dictionary and card creation toolkit with features specifically helpful for language learners. Allows text selection of subtitles for quick lookups and export to Anki with snapshot and audio for uninterrupted language immersion.
+
+### [Kata](https://play.google.com/store/apps/details?id=im.dacer.kata)
+
+Auto segregate Japanese text (kanji, katakana, hiragana), get the translation and show furigana above kanji. Can export to AnkiDroid.
+
+### [Nordict](https://github.com/vitkyrka/nordict)
+
+App with a learner-friendly interface to Swedish and Danish dictionaries. It also has varying degrees of support for various French, Portuguese, and Spanish dictionaries. AnkiDroid integration is one of the main features.  Flashcards can be created directly from the app, with one meaning per flashcard.  Images can be added to the card from Google Image Search, and JavaScript is used to display a subset of the embedded images and example sentences on the front.  The pronunciation audio from the dictionary is embedded in the flashcard.
+
+### [Pleco Chinese Dictionary](https://play.google.com/store/apps/details?id=com.pleco.chinesesystem)
+
+An integrated Chinese English dictionary/document reader/flashcard system with fullscreen handwriting input and live camera-based character lookups. Flashcards can be added directly into AnkiDroid and the Note type and field mappings are customizable.
+
+### [PronKi](https://github.com/warleysr/pronki)
+PronKi is an Android app that allows you to practice your pronunciation using your AnkiDroid flashcards. It also has other features that can be helpful on your language learning journey! 
+
+### [Smart Book](https://play.google.com/store/apps/details?id=com.kursx.smartbook)
+
+An app that allows you to read books in any foreign language. It provides the ability to translate any word in one click. It supports automatic synchronization of saved words with AnkiDroid.
+
+### [Takoboto Japanese Dictionary](https://play.google.com/store/apps/details?id=jp.takoboto)
+
+An offline Japanese-English, English-Japanese dictionary and Japanese language learning tool. It includes translations of some words in French, German and Russian and displays example sentences, kanji information and conjugated forms for each word.
+
+### [Text scanner for AnkiDroid](https://play.google.com/store/apps/details?id=com.altrech.ocrapp)
+
+An app that allows you to create and add flashcards to AnkiDroid containing a huge amount of text using your phone camera or gallery.
