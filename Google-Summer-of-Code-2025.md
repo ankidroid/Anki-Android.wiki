@@ -90,7 +90,7 @@ AnkiDroid has a real-time chat server on Discord! You can join the server by cli
 <a name="project_list"/>
 
 ## AnkiDroid's Project Ideas List
-The following is a list of AnkiDroid's 2024 GSoC project ideas. You are welcome to choose among these ideas or propose your own! However, if you're planning to propose something original, it's essential to engage with the AnkiDroid community beforehand in order to get feedback and guidance to improve the proposal. We'd also recommend taking a look at [issues](https://github.com/ankidroid/Anki-Android/issues) and seeing if there is a natural way to tie your idea to the AnkiDroid project's goals, otherwise, it might not be a good fit at this time.
+The following is a list of AnkiDroid's 2025 GSoC project ideas. You are welcome to choose among these ideas or propose your own! However, if you're planning to propose something original, it's essential to engage with the AnkiDroid community beforehand in order to get feedback and guidance to improve the proposal. We'd also recommend taking a look at [issues](https://github.com/ankidroid/Anki-Android/issues) and seeing if there is a natural way to tie your idea to the AnkiDroid project's goals, otherwise, it might not be a good fit at this time.
 
 Please note that the list of project ideas below is not set in stone: more projects may be added later, and some project descriptions may also change a bit, so check back regularly. In addition, the mentor assignments listed below are provisional, and may change depending on which proposals are eventually accepted.
 
