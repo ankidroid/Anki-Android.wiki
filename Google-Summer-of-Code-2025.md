@@ -12,7 +12,7 @@
 
 AnkiDroid has applied to participate in [Google Summer Of Code](https://summerofcode.withgoogle.com/)! GSoC is a global program which offers non-experienced contributors (and, historically, post-secondary students) the opportunity to discover and work with open-source organizations. The contributions are supported by a stipend. Contributors work closely with one or more mentors from an open-source organization to implement either a project idea by the organization, or a proposal of their own. You might be interested in our GSoC info pages from previous years: [2024](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2024)
 
-In order to receive updates about GSoC at Ankidroid, please subscribe to the AnkiDroid GSoC Announce mailing list and join the [Discord](https://discord.com/invite/qjzcRTx),
+In order to receive updates about GSoC at Ankidroid, please subscribe to the AnkiDroid GSoC Announce [mailing list](https://groups.google.com/g/anki-android?pli=1) and join the [Discord](https://discord.com/invite/qjzcRTx),
 
 Also, please note that acceptance into GSoC isn't a prerequisite for becoming an AnkiDroid contributor. The AnkiDroid project is run by the community for the community, and we welcome any contributors, you can start contributing immediately if you desire so. For the sake of transparency, we are all [volunteers](https://github.com/ankidroid/Anki-Android/wiki/OpenCollective-Payment-Process) here and if you participate now, it's as a volunteer, it does not guarantee, even implicitly, that you will be selected for GSoC.
 
@@ -24,11 +24,8 @@ Also, please note that acceptance into GSoC isn't a prerequisite for becoming an
 
 # Contributors
 Potential candidates should take a look at the guidelines on how to contribute to AnkiDroid:
-Google Summer of Code contributor guide
-Google's list of resources
-GSoC FAQ
-
-
+* [Google Summer of Code contributor guide](https://developers.google.com/open-source/gsoc/resources/guide)
+* [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq)
 * [GSOC Student Advice](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation)
 * [GSOC Student Guide](https://google.github.io/gsocguides/student/)
 * [Google's Resources](https://developers.google.com/open-source/gsoc/resources/)
@@ -41,12 +38,11 @@ GSoC FAQ
 
 ## Getting started
 If you're interested in applying to work with AnkiDroid for GSoC, please follow these steps:
-1. Sign up to the Ankidroid's mailing list in order to receive important notifications about AnkiDroid organization,
-1. Get better understanding of what AnkiDroid Orgniazation is all about by taking look at link,
-1. Read and follow the instructions in the contributors' guide carefully contributions guide link
-1. It would be advisable to start contribution in Ankidroid to get familiar with the contribution process. This will help us get an idea of what it's like to work with you — e.g. how independent, resourceful, responsive, etc. you are. It will also help you get a better understanding of the codebase, so that you can write a good and detailed project proposal.
-1. Once you've merged at least 2(or may be 1) pull requests, you will be added the contributor's role and be officially onboarded as participant! This step is a prerequisite to applying for GSoC.
-1. Now, you can select one or more GSoC projects that you're most interested in and write your project proposal! We'll add more details to this point if AnkiDroid is officially accepted into GSoC.
+1. Sign up to the Ankidroid's [mailing list](https://groups.google.com/g/anki-android?pli=1) in order to receive important notifications about AnkiDroid organization,
+1. Read and follow the instructions in the [contributors' guide](https://github.com/ankidroid/Anki-Android/wiki/Development-Guide) carefully contributions guide link
+1. Start contributing to Ankidroid to get familiar with the contribution process. This will help us get an idea of what it's like to work with you — e.g. how independent, resourceful, responsive, etc. you are. It will also help you get a better understanding of the codebase, so that you can write a good and detailed project proposal.
+1. Once your first pull request is merged, you will be given the contributor's role on discord and be officially onboarded as participant! This step is a prerequisite to applying for GSoC.
+1. Read the [project list](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/) and select the GSoC projects you're most interested in and write your project proposal following our [proposal template](https://docs.google.com/document/d/1zDRFZDylhi-xrlGwZ9xp2vUDxQ49JyHkmbVuyNwLPxo/edit?usp=sharing)!
 
 <a name="timeline"/>
 
@@ -85,22 +81,14 @@ View [Student Eligibility](https://developers.google.com/open-source/gsoc/faq#wh
 
 ## Communication
 
-AnkiDroid has a real-time chat server on Discord! You can join the server by clicking this [link](https://discord.com/invite/qjzcRTx) and you will then be able to communicate with the AnkiDroid community. Please feel free to ask for help from the community or if you have any general questions.
+You can join AnkiDroid's discord server by clicking this [link](https://discord.com/invite/qjzcRTx) in order to communicate with the AnkiDroid community. Please feel free to ask for help or ask any questions.
 
 <a name="project_list"/>
 
 ## AnkiDroid's Project Ideas List
-The following is a list of AnkiDroid's 2025 GSoC project ideas. You are welcome to choose among these ideas or propose your own! However, if you're planning to propose something original, it's essential to engage with the AnkiDroid community beforehand in order to get feedback and guidance to improve the proposal. We'd also recommend taking a look at [issues](https://github.com/ankidroid/Anki-Android/issues) and seeing if there is a natural way to tie your idea to the AnkiDroid project's goals, otherwise, it might not be a good fit at this time.
+Look at AnkiDroid's [2025 GSoC project ideas](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/). You are welcome to choose among these ideas or propose your own! However, if you're planning to propose something original, it's essential to engage with the mentors beforehand in order to get feedback and guidance to improve the proposal. You can also take a look at [issues](https://github.com/ankidroid/Anki-Android/issues) to get improvement ideas.
 
-Please note that the list of project ideas below is not set in stone: more projects may be added later, and some project descriptions may also change a bit, so check back regularly. In addition, the mentor assignments listed below are provisional, and may change depending on which proposals are eventually accepted.
-
-* [Multiple Profiles (175 hours)](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/edit?tab=t.0#heading=h.d1oyi03l364p)
-* [Review Reminder (175 hours)](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/edit?tab=t.0#heading=h.31bsq76n7vlm)
-* [Note Editor: Note Type Preview (175 hours)](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/edit?tab=t.0#heading=h.vmcdl07u9c0x)
-* [Tablet & Chromebook UI (175/350 hours)](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/edit?tab=t.0#heading=h.vzg2kg1doxd)
-* [Additional Widgets (175/350 hours)](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/edit?tab=t.0#heading=h.3xfgtyrd7ws)
-* [JavaScript Addons Support (175 hours)](https://docs.google.com/document/d/1Va6IWEYcWTkK4KDtyoFxtOKzpdcYe54GdrVpuMcFvlI/edit?tab=t.0#heading=h.xbq4e3kyyhid)
-* [[Your Project Here] (175/350 hours)](https://docs.google.com/document/d/12Q6SUGDE1SoepbOXqJX2MmFS57it8SXEMpYPl5y9XJM/edit#heading=h.tg4bb877bpa3)
+Please note that the list of project ideas is not set in stone: more projects may be added later, and some project descriptions may also change a bit, so check back regularly. In addition, the mentor assignments listed below are provisional, and may change depending on which proposals are eventually accepted.
 
 <a name="faqs"/>
 
@@ -110,11 +98,11 @@ A: Writing a good project proposal, engaging with the community, helping other c
 
 **Q: Can you be flexible around my other commitments in the summer?**
 
-A: Yes (within reason)! This year, GSoC is going to be a bit different from previous years. The program has been restructured in a way that allows contributors to take some time off for any other commitments such as exams. ([view timeline here.](https://developers.google.com/open-source/gsoc/timeline)) AnkiDroid will respect the same timelines that are given by GSoC; the main concern is whether you can still get the project done on time. Be upfront about your other commitments and make sure you schedule your time accordingly when creating your proposal. Other commitments you should list include time when you'll be in school and will commit less time to GSoC, time when you'll be travelling and away from GSoC work, any summer jobs you need to commit to, etc. We will try to be flexible around other time commitments, as long as your proposal convinces us that you will have enough time to complete the project by the end of the GSoC coding period. On the other hand, if you do not disclose other commitments, and it turns out that you are unable to commit to what you wrote on your proposal, this is grounds for failing the program.
+A: Yes (within reason)!  AnkiDroid will respect the same timelines that are given by GSoC; the main concern is whether you can still get the project done on time. Be upfront about your other commitments and make sure you schedule your time accordingly when creating your proposal. Other commitments you should list include time when you'll be in school and will commit less time to GSoC, time when you'll be travelling and away from GSoC work, any summer jobs you need to commit to, etc. We will try to be flexible around other time commitments, as long as your proposal convinces us that you will have enough time to complete the project by the end of the GSoC coding period. On the other hand, if you do not disclose other commitments, and it turns out that you are unable to commit to what you wrote on your proposal, this is grounds for failing the program.
 
 **Q: Can I submit more than one proposal to AnkiDroid?**
 
-A: Yes, you can. However, we strongly recommend picking one project and writing a solid proposal for it. Splitting attention across multiple projects might not be a great idea. (That said, since this is the first year GSoC is offering full-length and half-length projects, one exception might be if you're interested in doing either the 'full version' or the 'half version' of a project idea that can support both modes. In such a case, you would be welcome to submit both the 'full version' and the 'half version' as separate applications, but, before doing so, please make sure that you'd be happy with either outcome if you are selected.)
+A: No
 
 **Q: How early should I start working on the proposal?**
 
