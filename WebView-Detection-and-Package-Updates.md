@@ -23,7 +23,7 @@ The Android System WebView is a system component that is necessary for WebView t
   Again, you can fix this by updating to the latest version of [Android System WebView](https://play.google.com/store/apps/details?id=com.google.android.webview).
 
 
-* ## Outdated Android Native WebView:
+* ## Older WebView:
   This error is only applicable to older Android (<=7) devices. If you have received this message, you must follow the following steps:
 
   1. ### Disable the older System WebView on your device
