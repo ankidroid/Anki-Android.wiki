@@ -90,7 +90,7 @@ On opening the project, it should start to build, and eventually, it may prompt 
 
 If prompted, install the following missing SDK components one by one:
 
-  - Android SDK Build-tools and Android SDK platform (ensure the version matches the "compileSdk" in the project's [build.gradle file](https://github.com/ankidroid/Anki-Android/blob/main/AnkiDroid/build.gradle)).
+  - Android SDK Build-tools and Android SDK platform (ensure the version matches the "compileSdk" in the project's [libs.versions.toml file](https://github.com/ankidroid/Anki-Android/blob/main/gradle/libs.versions.toml#L2)).
   - Android Support Repository (latest version)
   - Android Support Library (latest version)
 
