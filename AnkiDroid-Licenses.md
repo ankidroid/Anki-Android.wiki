@@ -20,5 +20,5 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | [timber](https://github.com/JakeWharton/timber) | A logger with a small, extensible API which provides utility on top of Android's normal Log class | [Apache-2.0 license](https://github.com/JakeWharton/timber#Apache-2.0-1-ov-file) |
 | [jsoup](https://github.com/jhy/jsoup) | jsoup: the Java HTML parser, built for HTML editing, cleaning, scraping, and XSS safety | [MIT license](https://github.com/jhy/jsoup/#MIT-1-ov-file) |
 | [jsemver](https://github.com/zafarkhaja/jsemver) | Java implementation of the SemVer Specification | [MIT license](https://github.com/zafarkhaja/jsemver#MIT-1-ov-file) |
-| [FullDraggableDrawer](https://github.com/PureWriter/FullDraggableDrawer) | Make Android DrawerLayout can be dragged out in real-time within the range of fullscreen | Apache-2.0 license |
+| [FullDraggableDrawer](https://github.com/PureWriter/FullDraggableDrawer) | Make Android DrawerLayout can be dragged out in real-time within the range of fullscreen | [Apache-2.0 license](https://github.com/PureWriter/FullDraggableDrawer#Apache-2.0-1-ov-file) |
 | [MaterialTapTargetPrompt](https://github.com/sjwall/MaterialTapTargetPrompt) | Material Design tap target for Android | [Apache-2.0 license](https://github.com/sjwall/MaterialTapTargetPrompt#Apache-2.0-1-ov-file) |
