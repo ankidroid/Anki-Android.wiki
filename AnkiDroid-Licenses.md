@@ -22,3 +22,17 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | [jsemver](https://github.com/zafarkhaja/jsemver) | Java implementation of the SemVer Specification | [MIT license](https://github.com/zafarkhaja/jsemver#MIT-1-ov-file) |
 | [FullDraggableDrawer](https://github.com/PureWriter/FullDraggableDrawer) | Make Android DrawerLayout can be dragged out in real-time within the range of fullscreen | [Apache-2.0 license](https://github.com/PureWriter/FullDraggableDrawer#Apache-2.0-1-ov-file) |
 | [MaterialTapTargetPrompt](https://github.com/sjwall/MaterialTapTargetPrompt) | Material Design tap target for Android | [Apache-2.0 license](https://github.com/sjwall/MaterialTapTargetPrompt#Apache-2.0-1-ov-file) |
+| [Colorpicker](https://github.com/mrudultora/Colorpicker) | Customizable colorpicker library for Android | [Apache-2.0 license](https://github.com/mrudultora/Colorpicker#Apache-2.0-1-ov-file) |
+| [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language and its libraries| [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| [leakcanary](https://github.com/square/leakcanary) | A memory leak detection library for Android. | [Apache-2.0 license](https://github.com/square/leakcanary#Apache-2.0-1-ov-file) |
+| [junit5](https://github.com/junit-team/junit5) |  Testing framework for Java and the JVM | [EPL-2.0 license](https://github.com/junit-team/junit5/#EPL-2.0-1-ov-file) |
+| [mockito](https://github.com/mockito/mockito) | Mocking framework for unit tests written in Java | [MIT license](https://github.com/mockito/mockito#MIT-1-ov-file) |
+| [mockito-kotlin](https://github.com/mockito/mockito-kotlin) | Mockito with Kotlin | [MIT license](https://github.com/mockito/mockito-kotlin#MIT-1-ov-file) |
+| [JavaHamcrest](https://github.com/hamcrest/JavaHamcrest) | Java (and original) version of Hamcrest | [BSD-3-Clause license](https://github.com/hamcrest/JavaHamcrest#BSD-3-Clause-1-ov-file) |
+| [robolectric](https://github.com/robolectric/robolectric) | Android Unit Testing Framework | [MIT License](https://github.com/robolectric/robolectric?tab=License-1-ov-file#readme) |
+| [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) | Library support for Kotlin coroutines | [Apache-2.0 license](https://github.com/Kotlin/kotlinx.coroutines#Apache-2.0-1-ov-file) |
+| [mockk](https://github.com/mockk/mockk) | Mocking library for Kotlin| [Apache-2.0 license](https://github.com/mockk/mockk?tab=Apache-2.0-1-ov-file#Apache-2.0-1-ov-file) |
+| [JSON-java](https://github.com/stleary/JSON-java) | Implementation of a JSON package in Java | [Public domain](https://github.com/stleary/JSON-java?tab=License-1-ov-file#readme) |
+| [shared-preferences-mock](https://github.com/IvanShafran/shared-preferences-mock) | Library for unit testing shared preferences classes on Android | [MIT license](https://github.com/IvanShafran/shared-preferences-mock#MIT-1-ov-file) |
+| [turbine](https://github.com/cashapp/turbine) | A testing library for kotlinx.coroutines Flow | [Apache-2.0 license](https://github.com/cashapp/turbine#Apache-2.0-1-ov-file) |
+| [SearchPreference](https://github.com/ByteHamster/SearchPreference) | Library to search inside Android Preferences| [MIT license](https://github.com/ByteHamster/SearchPreference#MIT-1-ov-file) |
