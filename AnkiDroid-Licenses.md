@@ -2,9 +2,9 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 
 | Library | Description | License |
 | --- | --- | --- |
-| AndroidX | Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP. | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| AndroidX | Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | Google Material Design | Modular and customizable Material Design UI components for Android | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| [Android-Image-Cropper](https://github.com/CanHub/Android-Image-Cropper) | Image Cropping Library for Android, optimised for Camera / Gallery. | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| [Android-Image-Cropper](https://github.com/CanHub/Android-Image-Cropper) | Image Cropping Library for Android, optimised for Camera / Gallery | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | [nanohttpd](https://github.com/NanoHttpd/nanohttpd) | Tiny, easily embeddable HTTP server in Java | [BSD-3-Clause license](https://github.com/NanoHttpd/nanohttpd#BSD-3-Clause-1-ov-file) |
 | [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | Kotlin multiplatform / multi-format serialization | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | [seismic](https://github.com/square/seismic) | Android device shake detection | [Apache-2.0 license](https://github.com/square/seismic#Apache-2.0-1-ov-file) |
@@ -24,7 +24,7 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | [MaterialTapTargetPrompt](https://github.com/sjwall/MaterialTapTargetPrompt) | Material Design tap target for Android | [Apache-2.0 license](https://github.com/sjwall/MaterialTapTargetPrompt#Apache-2.0-1-ov-file) |
 | [Colorpicker](https://github.com/mrudultora/Colorpicker) | Customizable colorpicker library for Android | [Apache-2.0 license](https://github.com/mrudultora/Colorpicker#Apache-2.0-1-ov-file) |
 | [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language and its libraries| [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| [leakcanary](https://github.com/square/leakcanary) | A memory leak detection library for Android. | [Apache-2.0 license](https://github.com/square/leakcanary#Apache-2.0-1-ov-file) |
+| [leakcanary](https://github.com/square/leakcanary) | A memory leak detection library for Android | [Apache-2.0 license](https://github.com/square/leakcanary#Apache-2.0-1-ov-file) |
 | [junit5](https://github.com/junit-team/junit5) |  Testing framework for Java and the JVM | [EPL-2.0 license](https://github.com/junit-team/junit5/#EPL-2.0-1-ov-file) |
 | [mockito](https://github.com/mockito/mockito) | Mocking framework for unit tests written in Java | [MIT license](https://github.com/mockito/mockito#MIT-1-ov-file) |
 | [mockito-kotlin](https://github.com/mockito/mockito-kotlin) | Mockito with Kotlin | [MIT license](https://github.com/mockito/mockito-kotlin#MIT-1-ov-file) |
