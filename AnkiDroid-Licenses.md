@@ -36,3 +36,5 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | [shared-preferences-mock](https://github.com/IvanShafran/shared-preferences-mock) | Library for unit testing shared preferences classes on Android | [MIT license](https://github.com/IvanShafran/shared-preferences-mock#MIT-1-ov-file) |
 | [turbine](https://github.com/cashapp/turbine) | A testing library for kotlinx.coroutines Flow | [Apache-2.0 license](https://github.com/cashapp/turbine#Apache-2.0-1-ov-file) |
 | [SearchPreference](https://github.com/ByteHamster/SearchPreference) | Library to search inside Android Preferences| [MIT license](https://github.com/ByteHamster/SearchPreference#MIT-1-ov-file) |
+| AnkiDroid API | API is an interface provided by the AnkiDroid app | [LGPL-3.0 License](https://github.com/ankidroid/Anki-Android/blob/main/api/COPYING.LESSER)|
+| Anki| Anki's shared backend and web components, and the Qt frontend | [AGPL-3.0 License](https://github.com/ankitects/anki/blob/main/LICENSE) |
