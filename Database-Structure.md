@@ -68,6 +68,7 @@ CREATE TABLE cards (
      --   new: the order in which cards are to be studied; starts from 1.
      --   learning/relearning: epoch timestamp in seconds
      --   review: days since the collection's creation time
+     -- For cards in filtered decks, due represents the position of the card in the filtered deck. The value of due before moving to the filtered deck is saved as odue.
     ivl             integer not null,
       -- interval (used in SRS algorithm). Negative = seconds, positive = days
       -- v2 scheduler used seconds for (re)learning cards and days for review cards
