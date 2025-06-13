@@ -59,7 +59,7 @@ If it's unclear exactly what needs to be done, or how to do it, please don't hes
 ## Issues to get started with
 If you are a new developer looking to contribute something to AnkiDroid, please take a look and see if there's anything that you'd like to work on in the [issue tracker](https://github.com/ankidroid/Anki-Android/issues). 
 
-[The "Good First Issue" label](https://github.com/ankidroid/Anki-Android/labels/Good%20First%20Issue%21) has been added to any tasks that seem like a good way to get started working with the codebase.
+[The "Good First Issue" label](https://github.com/ankidroid/Anki-Android/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Good%20First%20Issue!%22) has been added to any tasks that seem like a good way to get started working with the codebase.
 
 If you are looking to make a lasting impact on the project from the get-go, [issues with the label "Help Wanted"](https://github.com/ankidroid/Anki-Android/issues?q=is%3Aopen+label%3A%22Help+Wanted%22) are tasks that we'd really like to have done but don't yet have time to do ourselves. 
 
