@@ -27,7 +27,7 @@ Anki contains basically the following types:
 4. Templates
 5. Collection
 
-More information on what these represent are clearly explained in http://ankisrs.net/docs/manual.html#basics.
+More information on what these represent are clearly explained in [Key Concepts](https://docs.ankiweb.net/getting-started.html#key-concepts).
 
 This document often refers to "epoch seconds/milliseconds". This is the amount of time that has passed since the [Unix Epoch](https://en.wikipedia.org/wiki/Epoch_(computing)) (1 January 1970 00:00:00 UT).
 
