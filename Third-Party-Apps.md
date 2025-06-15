@@ -14,6 +14,11 @@ Unofficial [AnkiConnect](https://git.foosoft.net/alex/anki-connect) support for 
 
 Extension app designed to enhance AnkiDroid's functionality. It currently offers convenient access to AnkiDroid's Card Practicing feature via permanent notifications with no need to open the app itself. It's planned to add home screen and lock screen widgets to practice cards.
 
+### [Chinese HSK Mandarin Assistant](https://play.google.com/store/apps/details?id=fr.berliat.hskwidget)
+
+Mandarin Assistant is an all-in-one tool for learning Mandarin.
+Developed while taking Chinese Mandarin classes, Mandarin Assistant lets you annotate existing words, add new ones, and detect words from images. You can then create word lists to reuse in home screen widgets—helping you learn every time you unlock your phone—or sync them with Anki to study using flashcards.
+
 ### [Hanping Chinese Dictionary](https://play.google.com/store/apps/details?id=com.embermitre.hanping.app.pro)
 
 Look up Mandarin Chinese words offline using English, Pinyin or Chinese characters (Hanzi) in a clean, intuitive, yet powerful interface. AnkiDroid Flashcards support (bulk export as well as auto-export when word is starred).
