@@ -16,7 +16,7 @@ Extension app designed to enhance AnkiDroid's functionality. It currently offers
 
 ### [Chinese HSK Mandarin Assistant](https://play.google.com/store/apps/details?id=fr.berliat.hskwidget)
 
-Mandarin Assistant is an all-in-one tool for learning Mandarin.
+Mandarin Assistant is an [open-source](https://github.com/licryle/Android-HSKFlashcardsWidget) all-in-one tool for learning Mandarin.
 Developed while taking Chinese Mandarin classes, Mandarin Assistant lets you annotate existing words, add new ones, and detect words from images. You can then create word lists to reuse in home screen widgets—helping you learn every time you unlock your phone—or sync them with Anki to study using flashcards.
 
 ### [Hanping Chinese Dictionary](https://play.google.com/store/apps/details?id=com.embermitre.hanping.app.pro)
