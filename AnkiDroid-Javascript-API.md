@@ -12,6 +12,9 @@ Additional information:
 * Anki (NOT AnkiDroid!) Addon that delivers many of the same functions in Anki Desktop. https://github.com/jhhr/AnkiJS-API . Or, with one less function (search in browser) in the Addon Store: https://ankiweb.net/shared/info/1490471827
 * [Extra-JS-API-functionality-by-silidev](https://github.com/ankidroid/Anki-Android/wiki/Extra-JS-API-functionality-by-silidev)
 
+## Not documented on this page yet (=> TODO)
+- 2.21: https://github.com/ankidroid/Anki-Android/issues/17716 https://github.com/ankidroid/Anki-Android/pull/17795
+
 ## API Setup 
 
 The API must be initialized before use. You **must** provide a developer contact before using the API. Your contact details are shown to users if breaking changes are made to the API.
