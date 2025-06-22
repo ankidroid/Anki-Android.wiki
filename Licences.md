@@ -34,6 +34,7 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | [mockk](https://github.com/mockk/mockk) | Mocking library for Kotlin| [Apache-2.0 license](https://github.com/mockk/mockk?tab=Apache-2.0-1-ov-file#Apache-2.0-1-ov-file) |
 | [JSON-java](https://github.com/stleary/JSON-java) | Implementation of a JSON package in Java | [Public domain](https://github.com/stleary/JSON-java?tab=License-1-ov-file#readme) |
 | [shared-preferences-mock](https://github.com/IvanShafran/shared-preferences-mock) | Library for unit testing shared preferences classes on Android | [MIT license](https://github.com/IvanShafran/shared-preferences-mock#MIT-1-ov-file) |
+| [Pictogrammers](https://pictogrammers.com) | Open-source iconography for designers and developers. See https://github.com/ankidroid/Anki-Android/pull/18002 | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | [turbine](https://github.com/cashapp/turbine) | A testing library for kotlinx.coroutines Flow | [Apache-2.0 license](https://github.com/cashapp/turbine#Apache-2.0-1-ov-file) |
 | [SearchPreference](https://github.com/ByteHamster/SearchPreference) | Library to search inside Android Preferences| [MIT license](https://github.com/ByteHamster/SearchPreference#MIT-1-ov-file) |
 | AnkiDroid API | API is an interface provided by the AnkiDroid app | [LGPL-3.0 License](https://github.com/ankidroid/Anki-Android/blob/main/api/COPYING.LESSER)|
