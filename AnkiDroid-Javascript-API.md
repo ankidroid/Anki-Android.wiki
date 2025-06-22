@@ -1143,7 +1143,7 @@ This was too hard to maintain here, so I moved it here: https://github.com/ankid
 The implementation of above functionality can be found in this github repo.
 [Anki Custom Card Layout](https://github.com/infinyte7/Anki-Custom-Card-Layout)
 
-# localstorage for persistent storage across decks
+## localstorage for persistent storage across decks
 AnkiDroid 2.21beta1 and above: Enable it in Settings > Advanced > localStorage in study screen
 Without this is will only persist until you leave the reviewer (more info: https://github.com/ankidroid/Anki-Android/issues/18319 )
 
