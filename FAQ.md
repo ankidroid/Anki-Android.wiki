@@ -366,6 +366,16 @@ Some Anki Add-ons can be made using [genanki](https://github.com/kerrickstaley/g
 If interested in creating such Add-ons as web app for AnkiDroid then view this.
 <br>[Create Addon in browser for Anki](https://github.com/infinyte7/Create-Addon-in-browser-for-Anki)
 
+----
+
+Anki Desktop can be installed on Android using Termux. This will allow you to use add-ons.
+
+Please note: this is highly technical and the community has nobody available to offer support for this at present
+
+* [Join the Anki Discord](https://discord.gg/qjzcRTx)
+* Then open: https://discord.com/channels/368267295601983490/1216428695481487460/1216490770924699818
+
+
 # Advanced formatting tips
 The [formatting wiki page](https://github.com/ankidroid/Anki-Android/wiki/Advanced-formatting) gives examples of how to achieve advanced flashcard formatting such as:
 
