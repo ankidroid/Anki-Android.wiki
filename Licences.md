@@ -4,6 +4,7 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | --- | --- | --- |
 | AndroidX | Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | Google Material Design | Modular and customizable Material Design UI components for Android | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| Google Material Design Icons | Material design system icons are simple, modern, friendly, and sometimes quirky. Each icon is created using our design guidelines to depict in simple and minimal forms the universal concepts used commonly throughout a UI. | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | [Android-Image-Cropper](https://github.com/CanHub/Android-Image-Cropper) | Image Cropping Library for Android, optimised for Camera / Gallery | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | [nanohttpd](https://github.com/NanoHttpd/nanohttpd) | Tiny, easily embeddable HTTP server in Java | [BSD-3-Clause license](https://github.com/NanoHttpd/nanohttpd#BSD-3-Clause-1-ov-file) |
 | [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | Kotlin multiplatform / multi-format serialization | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
