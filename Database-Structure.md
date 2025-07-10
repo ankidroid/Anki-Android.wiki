@@ -1,4 +1,7 @@
-This document contains a brief description of the Anki2 database structure as of version 11 (see `ver` field of the `col` table). There are planned upgrades to Anki's db structure as explained in [the planned changes document.](https://github.com/ankidroid/Anki-Android/wiki/Database-Structure-Planned-Changes.md)
+> [!IMPORTANT]
+> Pending updates to this document are explained in [the planned changes document.](https://github.com/ankidroid/Anki-Android/wiki/Database-Structure-Planned-Changes.md)
+
+This document contains a brief description of the Anki2 database structure as of version 11 (see `ver` field of the `col` table). 
 
 Thanks to @sartak and @fasiha for [starting to make this](https://gist.github.com/sartak/3921255).
 Additional thanks to @bibstha for [more documentation](https://github.com/bibstha/Anki-Android/wiki/Anki2-database-documentation)
@@ -289,6 +292,8 @@ Here is an annotated description of the JSONObjects in the models field of the `
 # Decks JSONObjects
 Here is an annotated description of the JSONObjects in the decks field of the `col` table:
 
+See: https://github.com/ankidroid/Anki-Android/blob/main/libanki/src/main/java/com/ichi2/anki/libanki/Deck.kt
+
 ```java
 {
 "deck id (creation time in epoch milliseconds for most decks, '1' for the default deck)"
@@ -311,7 +316,8 @@ Here is an annotated description of the JSONObjects in the decks field of the `c
           Its absent in filtered deck", 
     id: "deck ID (automatically generated long)", 
     mod: "last modification time", 
-    desc: "deck description"
+    desc: "deck description",
+    md: "(markdown description; optional boolean; default: false)": "false -> render description with legacy HTML rendering. true (Anki 2.1.41+) -> use Markdown rendering (with img tags stripped). If true, description is also included on the 'congrats' screen"
   }
 }
 ```
