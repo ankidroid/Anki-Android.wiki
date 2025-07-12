@@ -53,7 +53,7 @@ A pop-up dictionary for Android.  Allows you to highlight words in any app witho
 ### [PronKi](https://github.com/warleysr/pronki)
 PronKi is an Android app that allows you to practice your pronunciation using your AnkiDroid flashcards. It also has other features that can be helpful on your language learning journey! 
 
-###[Roster Capture](https://github.com/espertus/roster-capture)
+### [Roster Capture](https://github.com/espertus/roster-capture)
 
 Roster Capture is an Android app that helps teachers connect with their students by learning their names, faces, and how to address them. Teachers specify what information to collect (photos, preferred names, pronouns, audio pronunciations), and then pass the device around their classroom, letting students take selfies and add their information. The collected information is passed to AnkiDroid.
 
