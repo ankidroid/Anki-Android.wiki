@@ -72,12 +72,12 @@ You can also <a href='https://ankidroid.org/docs/manual.html#betaTesting'>access
 
 # Release Compatibility
 
-* 2.15+ will require Android 5.0 or greater (Lollipop, API21)
+* 2.20+ requires Android 7.0 (Nougat, API24)
+* 2.17+ requires Android 6.0 (Marshmallow, API23)
+* 2.15+ requires Android 5.0 or greater (Lollipop, API21)
 * 2.9-alpha releases are forwards and backwards compatible with 2.8.4
-* 2.9+ will require Android 4.0.3 or greater (Ice Cream Sandwich, API15)
+* 2.9+ requires Android 4.0.3 or greater (Ice Cream Sandwich, API15)
 * 2.8.4 requires Android 2.3.7 or greater (Gingerbread, API10)
-
-
 
 # More Help
 If you are still having problems with installing, please visit the <a href='http://ankidroid.org/docs/help.html'>Help</a> page.
