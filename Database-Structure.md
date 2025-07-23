@@ -204,7 +204,7 @@ CREATE TABLE revlog (
     lastIvl         integer not null,
        -- last interval (i.e. the last value of ivl. Note that this value is not necessarily equal to the actual interval between this review and the preceding review)
     factor          integer not null,
-      -- factor
+      -- The ease factor of the card in permille (parts per thousand). If FSRS is enabled, it is replaced by the FSRS difficulty normalized to a 100-1100 range. 
     time            integer not null,
        -- how many milliseconds your review took, up to 60000 (60s)
     type            integer not null
