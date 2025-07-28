@@ -42,11 +42,6 @@ Any violation to the guide is allowed if it enhances one of the following, by or
 ### Variable names must be in mixed case starting with lower case.
 * `int age;`
 * `float availableWidth;`
-### Non-public, non-static field names should start with m.
-* `private long mLongVariable;`
-* `private int mIntVariable;`
-### Static field names should start with s.
-* `private static MyClass sSingleton;`
 ### Constant (final variables) names must be all uppercase using underscore to separate words.
 * `public static final int SOME_CONSTANT = 42;`
 ### Associated constants (final variables) should be prefixed by a common type name.
