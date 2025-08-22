@@ -13,7 +13,6 @@ Other supplementary information can be found in the Wiki pages below:
 * [[Advanced card formatting guide|Advanced-formatting]]
 * [[AnkiDroid Javascript API|AnkiDroid-Javascript-API]]
 * [[List of permissions|Permissions]]
-* [[List of freely distributable fonts|Freely-distributable-fonts]]
 * [[List of Third Party Apps which integrate with AnkiDroid|Third-Party-Apps]]
 
 ## Documentation for contributors and developers
