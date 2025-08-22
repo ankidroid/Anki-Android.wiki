@@ -38,7 +38,6 @@ This page contains information on how you can contribute back to the AnkiDroid p
 * [Checking database modifications](#checking-database-modifications)
 * [To do from time to time](#to-do-from-time-to-time)
   - [Licenses](#licenses)
-  - [Download localized strings](#download-localized-strings)
   - [Alternative markets](#download-localized-strings)
 ---
 
