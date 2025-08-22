@@ -481,11 +481,6 @@ In addition to maintaining the issues tracker, here are a few things that someon
 1. Check that all files mention the GNU-GPL license.
 1. Add it to those who don't.
 
-## Download localized strings
-1. From AnkiDroid's top directory, run ```./tools/update-localizations.py```.
-1. To build a new package on Crowdin, the script needs the Crowdin API key. Ask on the mailing list and we will send it to you.
-1. Commit and push.
-
 ## Alternative markets
 1. Check whether the versions are AnkiDroid's latest release. If not, contact the person responsible for this Market.
 1. Look for new alternative markets (especially in non-English languages) and upload there (please update the Wiki then).
