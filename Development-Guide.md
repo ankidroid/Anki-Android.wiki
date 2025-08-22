@@ -77,7 +77,7 @@ Increasing [test coverage](https://github.com/ankidroid/Anki-Android/wiki/Develo
 
 ## Submitting feature requests
 
-If you want to create your own feature, please post a feature request [via an issue](https://github.com/ankidroid/Anki-Android/issues/new?assignees=&labels=&template=feature_request.md&title=) so that the core contributors can confirm whether it would be accepted. 
+Please post feature requests [on the forums](https://forums.ankiweb.net/c/ankidroid/suggestions/23) for discussion. State that you'd be willing to code the feature.
 
 # Source code
 First, register here on GitHub, and follow the [instructions](https://help.github.com/articles/fork-a-repo/) on GitHub on the Anki-Android repository to fork and clone the code. If you want to be notified about each new improvement/bugfix, please subscribe to the [commits feed for the main branch](https://github.com/ankidroid/Anki-Android/commits/main.atom).
