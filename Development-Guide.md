@@ -27,7 +27,6 @@ This page contains information on how you can contribute back to the AnkiDroid p
   - [Making parallel builds](#making-parallel-builds)
   - [Anki database structure](#anki-database-structure)
   - [Branching Model](#branching-model)
-  - [Localization Administration](#localization-administration)
   - [Code Coverage](#code-coverage)
 * [Developer options](#developer-options)
 * [Other development tools](#other-development-tools)
@@ -343,16 +342,6 @@ See the [[separate wiki page|Database-Structure]] for a description of the datab
 
 ## Branching Model
 See the [[Release Procedure Wiki Page|Release-Procedure]]
-
-## Localization Administration
-Updating the main strings from Git to Crowdin is a pretty delicate thing. Uploading an empty string.xml for instance would delete all translations. And uploading changed strings delete as well all translations. This is the desired behavior in most cases, but when just some English typos are corrected this shouldn't destroy all translations.
-
-In this case, it's necessary to:
-
-  1. rebuild a download package at first (option "r" in script [currently broken])
-  1. download all translations (update-translations.py)
-  1. upload the changed strings
-  1. reupload the translations (option "t" and language "all").
 
 ## Code Coverage
 
