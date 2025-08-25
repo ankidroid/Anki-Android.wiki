@@ -13,3 +13,9 @@ In this case, it's necessary to:
   1. download all translations (update-translations.py)
   1. upload the changed strings
   1. reupload the translations (option "t" and language "all").
+
+## CI
+
+Ensure there are no failures in the [unit test workflow](https://github.com/ankidroid/Anki-Android/actions/workflows/tests_unit.yml?query=event%3Aschedule)  (scheduled daily).
+
+
