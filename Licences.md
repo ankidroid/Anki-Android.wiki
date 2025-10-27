@@ -23,7 +23,6 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | [jsoup](https://github.com/jhy/jsoup) | jsoup: the Java HTML parser, built for HTML editing, cleaning, scraping, and XSS safety | [MIT license](https://github.com/jhy/jsoup/#MIT-1-ov-file) |
 | [jsemver](https://github.com/zafarkhaja/jsemver) | Java implementation of the SemVer Specification | [MIT license](https://github.com/zafarkhaja/jsemver#MIT-1-ov-file) |
 | [FullDraggableDrawer](https://github.com/PureWriter/FullDraggableDrawer) | Make Android DrawerLayout can be dragged out in real-time within the range of fullscreen | [Apache-2.0 license](https://github.com/PureWriter/FullDraggableDrawer#Apache-2.0-1-ov-file) |
-| [MaterialTapTargetPrompt](https://github.com/sjwall/MaterialTapTargetPrompt) | Material Design tap target for Android | [Apache-2.0 license](https://github.com/sjwall/MaterialTapTargetPrompt#Apache-2.0-1-ov-file) |
 | [Colorpicker](https://github.com/mrudultora/Colorpicker) | Customizable colorpicker library for Android | [Apache-2.0 license](https://github.com/mrudultora/Colorpicker#Apache-2.0-1-ov-file) |
 | [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language and its libraries| [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | [leakcanary](https://github.com/square/leakcanary) | A memory leak detection library for Android | [Apache-2.0 license](https://github.com/square/leakcanary#Apache-2.0-1-ov-file) |
