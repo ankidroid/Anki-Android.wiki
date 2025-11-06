@@ -40,4 +40,4 @@ If dependabot needs configuration changes (to ignore a dependency or a version),
 
 1. Download and extract `z-proguard-mappings.tar.gz` from the relevant build in [Releases](https://github.com/ankidroid/Anki-Android/releases)
 2. Run `retrace`
-  * macOS command: `pbpaste | "${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/retrace" "/Users/davidallison/Downloads/proguard-ad-2-23-a6/build/outputs/mapping/fullRelease/mapping.txt" | sed "1d" | pbcopy`
+    * macOS command: `pbpaste | "${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/retrace" "/Users/davidallison/Downloads/proguard-ad-2-23-a6/build/outputs/mapping/fullRelease/mapping.txt" | sed "1d" | pbcopy`
