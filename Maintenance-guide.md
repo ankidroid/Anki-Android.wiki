@@ -33,3 +33,11 @@ The flow for dependency updates is a circle
 - the cycle repeats: dependabot makes PRs to the `dependency-updates` branch, etc
 
 If dependabot needs configuration changes (to ignore a dependency or a version), the configuration should be done in the [`.github/dependabot.yaml`](https://github.com/ankidroid/Anki-Android/blob/main/.github/dependabot.yml) file, not via any UI interaction. The difference is that the YAML config is reviewable text while the UI modifies some opaque database and thus is not manageable or reviewable.
+
+## ACRA
+
+### Deobfuscating stack traces
+
+1. Download and extract `z-proguard-mappings.tar.gz` from the relevant build in [Releases](https://github.com/ankidroid/Anki-Android/releases)
+2. Run `retrace`
+  * macOS command: `pbpaste | "${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/retrace" "/Users/davidallison/Downloads/proguard-ad-2-23-a6/build/outputs/mapping/fullRelease/mapping.txt" | sed "1d" | pbcopy`
