@@ -19,6 +19,10 @@ Extension app designed to enhance AnkiDroid's functionality. It currently offers
 Mandarin Assistant is an [open-source](https://github.com/licryle/Android-HSKFlashcardsWidget) all-in-one tool for learning Mandarin.
 Developed while taking Chinese Mandarin classes, Mandarin Assistant lets you annotate existing words, add new ones, and detect words from images. You can then create word lists to reuse in home screen widgets—helping you learn every time you unlock your phone—or sync them with Anki to study using flashcards.
 
+### [Dokuen Furigana Reader](https://play.google.com/store/apps/details?id=io.github.dokuendev.dokuenreader)
+
+A Japanese reading tool that overlays furigana on text on the phone's screen, either overlaid directly on top of other apps like web pages or e-readers, or via the phone's camera for reading physical books, street signs, restaurant menus, etc. It features a built-in dictionary with one-tap Anki integration, allowing new vocabulary words to be sent directly to an AnkiDroid deck.
+
 ### [GlyphAnki](https://github.com/R0uli078/GlyphAnki)
 
 Extension app designed to enhance AnkiDroid's functionality. It currently allows reviewing AnkiDroid decks via the Nothing Phone (3) GlyphMatrix using the volume buttons, without needing to look at the screen. It supports Japanese and Chinese cards, HTML content, and optional audio playback.
