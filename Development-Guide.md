@@ -275,11 +275,11 @@ An apk file signed with a standard "debug" key will be generated named `"AnkiDro
 Patches can be used to share partial work
 
 #### Creating a patch
+<img width="200px" alt="The Commit pane of Android Studio: a user has right clicked on the 'Changes' item and a context menu shows options, with 'Copy as Patch to Clipboard' highlighted (5 from the bottom of the list)" src="https://github.com/user-attachments/assets/52a55e21-36b4-4588-bf70-c550fed9119c" />
 
-<img width="200px" alt="The Commit pane of Android Studio: a user has right clicked on the 'Changes' item and a context menu shows options, with 'Copy as Patch to Clipboard' highlighted (5 from the bottom of the list)" src="https://github.com/user-attachments/assets/0d225d27-4502-4ba4-9c24-e27bd02a6241" />
 <img width="146" height="206" alt="" src="https://github.com/user-attachments/assets/c4a113b2-8aa5-40bb-8fa7-be4900c9e38e" />
 
-1. In Android Studio, right click your changes and select `Copy as Patch to Clipboard`
+1. In Android Studio's 'Commit' pane, right click 'changes' and select `Copy as Patch to Clipboard`
 2. On GitHub/Discord, paste the patch, and surround with a `patch` code fence
 3. Optionally, wrap the content in a `details` HTML tag to ensure the message is legible:
 
