@@ -28,6 +28,9 @@ This page contains information on how you can contribute back to the AnkiDroid p
   - [Anki database structure](#anki-database-structure)
   - [Branching Model](#branching-model)
   - [Code Coverage](#code-coverage)
+  - [Creating and applying patches](#creating-and-applying-patches)
+    - [Creating a patch](#creating-a-patch)
+    - [Applying a patch](#applying-a-patch)
 * [Developer options](#developer-options)
 * [Other development tools](#other-development-tools)
   - [SQLite browser](#sqlite-browser)
@@ -266,6 +269,48 @@ gradlew.bat assembleDebug
 
 An apk file signed with a standard "debug" key will be generated named `"AnkiDroid-debug.apk"` in:
 `%AnkiDroidRoot%/AnkiDroid/build/outputs/apk/`
+
+### Creating and applying patches
+
+Patches can be used to share partial work
+
+#### Creating a patch
+
+<img width="200px" alt="The Commit pane of Android Studio: a user has right clicked on the 'Changes' item and a context menu shows options, with 'Copy as Patch to Clipboard' highlighted (5 from the bottom of the list)" src="https://github.com/user-attachments/assets/0d225d27-4502-4ba4-9c24-e27bd02a6241" />
+<img width="146" height="206" alt="" src="https://github.com/user-attachments/assets/c4a113b2-8aa5-40bb-8fa7-be4900c9e38e" />
+
+1. In Android Studio, right click your changes and select `Copy as Patch to Clipboard`
+2. On GitHub/Discord, paste the patch, and surround with a `patch` code fence
+3. Optionally, wrap the content in a `details` HTML tag to ensure the message is legible:
+
+**Example**
+
+````
+<details> 
+<summary>Patch</summary>
+ 
+```patch
++ aaa
+- bbb
+```
+   
+</details>
+````
+
+<details> 
+<summary>Patch</summary>
+ 
+```patch
++ aaa
+- bbb
+```
+
+</details>
+
+#### Applying a patch
+
+* Double-tap shift in Android Studio and select `Apply Patch from Clipboard` 
+<img width="911" height="141" alt="" src="https://github.com/user-attachments/assets/25d2b8fd-fa81-426c-b6fe-a03923d93298" />
 
 ## Continuous Integration
 
