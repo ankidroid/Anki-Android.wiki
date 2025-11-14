@@ -309,7 +309,7 @@ Patches can be used to share partial work
 
 #### Applying a patch
 
-* Double-tap shift in Android Studio, select the 'Actions' tab, then select `Apply Patch from Clipboard` 
+* Double-tap shift in Android Studio, select the 'Actions' tab, start typing "Apply" to begin filtering available actions, then select `Apply Patch from Clipboard` 
 <img width="909" height="188" alt="Screenshot 2025-11-14 at 11 49 46" src="https://github.com/user-attachments/assets/9d05e09f-cf18-4a34-8f93-64c239a395a2" />
 
 
