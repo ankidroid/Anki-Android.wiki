@@ -309,8 +309,9 @@ Patches can be used to share partial work
 
 #### Applying a patch
 
-* Double-tap shift in Android Studio and select `Apply Patch from Clipboard` 
-<img width="911" height="141" alt="" src="https://github.com/user-attachments/assets/25d2b8fd-fa81-426c-b6fe-a03923d93298" />
+* Double-tap shift in Android Studio, select the 'Actions' tab, then select `Apply Patch from Clipboard` 
+<img width="909" height="188" alt="Screenshot 2025-11-14 at 11 49 46" src="https://github.com/user-attachments/assets/9d05e09f-cf18-4a34-8f93-64c239a395a2" />
+
 
 ## Continuous Integration
 
