@@ -5,7 +5,9 @@ There are three main phases the project alternates between (alpha, beta, stable)
 
 We use a simple branching model where "main" (the default branch) contains the latest (unstable) development code, which is where all merge requests should be submitted. Alphas a released from main during this phase.
 
-When we move into the "beta" phase of the development cycle, we create a branch "release-N.n" (N.n being the version code) which is only for important bug fixes. During this period, important bug fixes are cherry-picked from main on to the release branch by the development team into "release-N.n" (see below). 
+When we move into the "beta" phase of the development cycle, we create a branch "release-N.n" (N.n being the version code) which is only for important bug fixes. During this period, important bug fixes are cherry-picked from main on to the release branch by the development team into "release-N.n" (see below). Note that sometimes we follow a "delayed branch" optimization where do start releasing betas directly from main and continue doing so while normal main merge activity carries on. Only when a merge happens on main that might affect stability or introduce a regression do we branch, retroactively, on the commit prior to questionable change.
+
+The first beta typically still goes to the 'alpha' ("Closed Testing" in Google terms) track (via the Triple-T Play Store Publisher plugin directives in `AnkiDroid/build.gradle`) and is then promoted to the "Open Testing" / 'beta' track manually in the Play Store Dashboard. Subsequent beta / public releases are typically released directly to the 'beta' track via changing that track directive in the build.gradle file
 
 If an urgent bug is discovered shortly after a major release, commits will be added to that "release-N.n" branch and releases will be made from it.
 
