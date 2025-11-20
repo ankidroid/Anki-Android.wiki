@@ -24,14 +24,6 @@ If an urgent bug is discovered shortly after a major release, commits will be ad
 Check out the release branch and using git on the command line `cherry-pick -x commit-hash` the commits from main that you want
 
 
-## Amazon App Store
-
-This is a manual process as the amazon gradle publishing plugin is currently unmaintained, but Amazon has begun accepting our builds again
-
-You need to be part of Nicolas Raoul's Amazon Developer organization (he can send you an invite, currently Mike Hardy is a member) and with that you authority you may create new releases and submit them for review / distribution. You will also need the Amazon App Store publishing credential JSON (similar to the Google Publishing JSON needed for the Play Store)
-
-After running the release script, for public releases only, there should be a new release present on the Amazon App Store in unpublished state: https://developer.amazon.com/apps-and-games/console/apps/list.html - fill in the description for the release, and submit it for review
-
 ## GitHub Automated Publish Workflow
 
 ### Crowdin / translations sync
@@ -43,12 +35,12 @@ After running the release script, for public releases only, there should be a ne
 1. Have someone review and approve the PR and merge it to main
 1. If no strings were deleted, and there is a release branch for the current release, then you may cherry-pick the i18n sync commit to the release branch as well, as it will be backwards-compatible. If strings were deleted then new strings must not be cherry-picked as the code will be looking for deleted strings and crash.
 
-### Cutting a new release branch
+### Cutting a new release branch / Starting betas
 
 1. Checkout the main branch and verify everything is working with a `./gradlew clean jacocoTestReport`
 1. Make the branch, for example if you want `release-2.14` you do a `git co -b release-2.14`
    1. If the build.gradle has not been switched to beta yet, edit `AnkiDroid/build.gradle` to switch the version from alphaNN to `beta0`, [like this](https://github.com/ankidroid/Anki-Android/commit/7925e065ede4312ec795819a44fa9bea9cf12ce3) (the release script will handle taking it from `0` to `1` on the first run)
-   1. If the build.gradle has already been switched to beta, then after you push the branch you must switch main to alpha numbering on the next version, and switch it back to the alpha track for play release, or the alpha builds will overwrite the beta ones
+   1. If the build.gradle `track` has already been set to `beta` ("Open Testing" in Play Store terms), then after you push the branch you must switch main to alpha numbering on the next version, and switch it back to the `alpha` track ("Closed Testing") for play release, or the alpha builds will overwrite the beta ones
 1. Push the changes (for example if you are making `release-2.14` - `git push --set-upstream origin release-2.14`)
 1. Now follow the "Publishing new versions" section here, but select the new branch you just pushed
 1. The first beta usually goes to the Google Play Store alpha testing group. Later (after the first beta survives alpha testing and you manually promote to beta) when you want to publish it automatically to the beta channel, you need to change the appropriate line to be beta instead of alpha: https://github.com/ankidroid/Anki-Android/blob/aa61add0360596ca3e0cbf967a652496aee1be49/AnkiDroid/build.gradle#L183
