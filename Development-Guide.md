@@ -283,9 +283,9 @@ Patches can be used to share partial work
 2. On GitHub/Discord, paste the patch, and surround with a `patch` code fence
 3. Optionally, wrap the content in a `details` HTML tag to ensure the message is legible:
 
-**Example**
+**Example Markdown**
 
-````
+````md
 <details> 
 <summary>Patch</summary>
  
