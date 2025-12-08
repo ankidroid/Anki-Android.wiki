@@ -1,6 +1,6 @@
 ### Getting Started
 
-We always welcome any contributors, and you can start contributing immediately if you desire so. Feel free to join our Discord: [#dev-ankidroid](https://discord.gg/qjzcRTx) to join the community, or if you need help with the below.  We are all [volunteers](https://github.com/ankidroid/Anki-Android/wiki/OpenCollective-Payment-Process). 
+We always welcome any contributors, and you can start contributing immediately if you desire so. Feel free to join our Discord: [#ankidroid-dev](https://discord.gg/qjzcRTx) to join the community, or if you need help with the below.  We are all [volunteers](https://github.com/ankidroid/Anki-Android/wiki/OpenCollective-Payment-Process). 
 
 This page contains information on how you can contribute back to the AnkiDroid project. You do not have to read all of it, just come back when you need an answer to a commonly asked question. 
 
