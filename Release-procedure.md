@@ -54,3 +54,8 @@ Check out the release branch and using git on the command line `cherry-pick -x c
 1. For public releases
   - make sure changelog.asc in ankidroiddocs has an entry for the new version on it's main branch or the release script will abort
   - go to the various stores (Google Play Store, Amazon App Store, Huawei AppGallery) and submit the new build for release
+
+# Preparing main branch for new development
+
+1. Once the release branch is cut and targeting `beta` release channel in `AnkiAndroid/build.gradle`, the main branch should be pointed at `alpha` release channel and have versionCode/versionName changed to the new alpha series
+1. Once a stable release has been made, the `.github/workflows/milestone.yml` file should be updated to point to the milestone for the next release so that issues and PRs are no longer tagged at the already released version automatically
