@@ -5,15 +5,13 @@
 This api allows deck developer to add functionality to cards that can call native functions defined in AnkiDroid. This can be used to design  new layouts for buttons, cards info, top bar card counts, mark, flag etc. 
 
 Additional information:
+* [Issues tagged JS API](https://github.com/ankidroid/Anki-Android/issues?q=label%3A"JS%20API")
 * Forum thread about this JS API: https://forums.ankiweb.net/t/js-api-discussion/44907/2
 * [AbstractFlashcardViewer.java](https://github.com/ankidroid/Anki-Android/blob/main/AnkiDroid/src/main/java/com/ichi2/anki/AbstractFlashcardViewer.java#L3404)
 * [js-api.js](https://github.com/ankidroid/Anki-Android/blob/main/AnkiDroid/src/main/assets/scripts/js-api.js#L12)
 * [AnkiDroid JS API Test Deck](https://ankiweb.net/shared/info/1045118423)
 * Anki (NOT AnkiDroid!) Addon that delivers many of the same functions in Anki Desktop. https://github.com/jhhr/AnkiJS-API . Or, with one less function (search in browser) in the Addon Store: https://ankiweb.net/shared/info/1490471827
 * [Extra-JS-API-functionality-by-silidev](https://github.com/ankidroid/Anki-Android/wiki/Extra-JS-API-functionality-by-silidev)
-
-## Not documented on this page yet (=> TODO)
-- 2.21: https://github.com/ankidroid/Anki-Android/issues/17716 https://github.com/ankidroid/Anki-Android/pull/17795
 
 ## API Setup 
 
@@ -320,6 +318,18 @@ Open tags dialog to add tags to current Notes
 ```html
 <button onclick="api.ankiAddTagToCard();">Show Tag Dialog to add tag</button>
 ```
+
+* #### Name
+```js
+api.ankiSetNoteTags(...);
+```
+
+* #### Info
+Adds or remvces specific tags.
+
+* #### Usage
+??? See [Final PR](https://github.com/ankidroid/Anki-Android/pull/18624) and also see in some [issues](https://github.com/ankidroid/Anki-Android/issues?q=label%3A"JS%20API"). 
+
 
 
 ## Show options menu using JavaScript
