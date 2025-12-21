@@ -305,7 +305,7 @@ Suspend current Notes showing in reviewer UI
 <button onclick="api.ankiSuspendNote();">Suspend Note</button>
 ```
 
-## Tag Cards
+## Open Tag Dialog
 * #### Name
 ```js
 api.ankiAddTagToCard();
@@ -319,17 +319,19 @@ Open tags dialog to add tags to current Notes
 <button onclick="api.ankiAddTagToCard();">Show Tag Dialog to add tag</button>
 ```
 
+## Set or remove specific tags
 * #### Name
 ```js
-api.ankiSetNoteTags(...);
+api.ankiSetNoteTags(tags: string[]);
 ```
 
 * #### Info
-Adds or remvces specific tags.
+Adds or removes specific tags.
 
 * #### Usage
-??? See [Final PR](https://github.com/ankidroid/Anki-Android/pull/18624) and also see in some [issues](https://github.com/ankidroid/Anki-Android/issues?q=label%3A"JS%20API"). 
+This probably sets ONLY the tags in the array, all others are removed.
 
+See also [Final PR](https://github.com/ankidroid/Anki-Android/pull/18624) and also see in some [issues](https://github.com/ankidroid/Anki-Android/issues?q=label%3A"JS%20API"). 
 
 
 ## Show options menu using JavaScript
