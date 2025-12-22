@@ -26,11 +26,6 @@ The easiest way to install AnkiDroid is via your favorite app-store:
         src="https://github.com/ankidroid/Anki-Android/raw/main/docs/graphics/logos/amazon-badge.png"/>
 </a>
 
-<a href="https://appgallery5.huawei.com/#/app/C102711481">
-    <img alt="Get it on Huawei app gallery" height="80"
-        src="https://github.com/ankidroid/Anki-Android/raw/main/docs/graphics/logos/huawei-badge.png"/>
-</a>
-
 </div>
 
 
