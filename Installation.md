@@ -66,7 +66,7 @@ If these links don't work, open the Google Play application on your device, sear
 You can also <a href='https://ankidroid.org/docs/manual.html#betaTesting'>access the latest beta or alpha version on Google Play</a>
 
 * Open Google Play and use the options menu on the AnkiDroid app details screen to participate in the beta program
-* For the alpha program involves the extra step of joining [the alpha testers google group](https://groups.google.com/forum/#!forum/ankidroidalphatesters) - you will receive no messages but joining signals to Google that you should receive alpha releases as we publish them
+* For the alpha program involves the extra step of joining [the alpha testers Google Group](https://groups.google.com/forum/#!forum/ankidroidalphatesters) - you will receive no messages but joining signals to Google that you should receive alpha releases as we publish them
 * To get a beta or alpha update with no delay instead of waiting, may manually tap the button to scan for updates in the Google Play Store app on your device, then update via the update button in the list of app updates found (not in the app details section).
 * To leave the program you will need to reverse the above steps, then uninstall and reinstall AnkiDroid
 
