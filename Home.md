@@ -1,5 +1,5 @@
 ## Main documentation
-The main AnkiDroid documentation is hosted on [ankidroid.org](https://ankidroid.org). Translations and corrections can be submitted to the [ankidroiddocs github page](https://github.com/ankidroid/ankidroiddocs).
+The main AnkiDroid documentation is hosted on [ankidroid.org](https://ankidroid.org). Translations and corrections can be submitted to the [ankidroiddocs GitHub page](https://github.com/ankidroid/ankidroiddocs).
 
 * [Official user manual](https://ankidroid.org/docs/manual.html)
 * [Bug reports and feature requests](https://ankidroid.org/docs/help.html)
@@ -11,7 +11,7 @@ Other supplementary information can be found in the Wiki pages below:
 * [[Installation guide|Installation]]
 * [[Frequently asked questions|FAQ]]
 * [[Advanced card formatting guide|Advanced-formatting]]
-* [[AnkiDroid Javascript API|AnkiDroid-Javascript-API]]
+* [[AnkiDroid JavaScript API|AnkiDroid-Javascript-API]]
 * [[List of permissions|Permissions]]
 * [[List of Third Party Apps which integrate with AnkiDroid|Third-Party-Apps]]
 
