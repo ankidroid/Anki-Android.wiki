@@ -76,3 +76,7 @@ An offline Japanese-English, English-Japanese dictionary and Japanese language l
 ### [Text scanner for AnkiDroid](https://play.google.com/store/apps/details?id=com.altrech.ocrapp)
 
 An app that allows you to create and add flashcards to AnkiDroid containing a huge amount of text using your phone camera or gallery.
+
+### [Vocabulens: Vocabulary](https://play.google.com/store/apps/details?id=com.iwsocorp.vobynotes)
+
+Vocabulens is a vocabulary learning app designed to help users capture, understand, and retain new words efficiently. It allows users to save words from text scanning or manual input, look up definitions and examples using free dictionary sources, and organize vocabulary into personal notes. Vocabulens supports offline access, making it easy to review words anytime. Users can turn their vocabulary into flashcards and export them to AnkiDroid. With Duolingo–style practice and simple sharing features, Vocabulens helps learners build vocabulary consistently and effectively without distraction.
