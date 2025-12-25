@@ -1,2 +1,0 @@
-"The very start of ..." is a phrase used to refer to the beginning of something. It emphasizes the initial point or moment when an event or process begins. 
-For example, "At the very start of the movie, we see the main character."
