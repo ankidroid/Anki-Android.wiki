@@ -43,3 +43,4 @@ This page lists the open-source licenses used by AnkiDroid and its dependencies.
 | Anki| Anki's shared backend and web components, and the Qt frontend | [AGPL-3.0 License](https://github.com/ankitects/anki/blob/main/LICENSE) |
 |Anki dependencies| Dependencies used by Anki | [Licenses](https://github.com/ankitects/anki/blob/main/LICENSE) |
 |ViewBindingPropertyDelegate (vbpd)| Simplifies Android view bindings | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| Discord Logo | Official branding icon (Clyde) | [Discord Brand Guidelines](https://discord.com/branding) |
