@@ -26,7 +26,7 @@ The Android System WebView is a system component that is necessary for WebView t
 * ## Older WebView:
   This error is only applicable to older Android (<=7) devices. If you have received this message, you must follow the following steps:
 
-  1. ### enable the older System WebView on your device
+  1. ### Disable the older System WebView on your device
      To do this,
 
       1. Open the Settings app on your device.
