@@ -2,6 +2,7 @@
 AnkiDroid is [free (open source) software](https://en.wikipedia.org/wiki/Free_and_open-source_software), and is run entirely by volunteers. This page contains information on how you can contribute back to the AnkiDroid project.
 
 Here are some links to other pages related to contributing to AnkiDroid:
+* [Anki-Android: `CONTRIBUTING.md`](https://github.com/ankidroid/Anki-Android/blob/main/CONTRIBUTING.md)
 * [[Development guide|Development-Guide]]
 * [Alpha/beta testing](http://ankidroid.org/manual.html#betaTesting)
 
