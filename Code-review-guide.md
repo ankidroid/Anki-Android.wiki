@@ -22,7 +22,7 @@ Pull Requests shouldn't make the code worse, but giving contributors a good firs
 ## Finding Pull Requests
 
 
-* [Sample query](https://github.com/ankidroid/Anki-Android/issues?q=state%3Aopen%20is%3Apr%20-label%3A%22Has%20Conflicts%22%20-label%3A%22Needs%20Author%20Reply%22%20draft%3Afalse%20-label%3A%22Blocked%20by%20dependency%22)
+* [Sample query](https://github.com/ankidroid/Anki-Android/issues?q=state%3Aopen%20is%3Apr%20-label%3A%22Has%20Conflicts%22%20-label%3A%22Needs%20Author%20Reply%22%20draft%3Afalse%20-label%3A%22Blocked%20by%20dependency%22%20-author%3A%40me)
 * [Unlabeled PRs](https://github.com/ankidroid/Anki-Android/issues?q=state%3Aopen%20is%3Apr%20no%3Alabel)
 
 
@@ -31,6 +31,7 @@ Pull Requests shouldn't make the code worse, but giving contributors a good firs
 | Review High Priority          | `label:"Review High Priority"`  |                                 |
 | Needs Review                  | `label:"Needs Review"`          |                                 |
 | Needs Second Approval         | `label:"Needs Second Approval"` |                                 |
+| (exclude): My PRs             | `-author:@me`                   |                                 |
 | (exclude): Has Conflicts      | `label:"Has Conflicts"`         | Check occasionally              |
 | (exclude): Needs Author Reply | `label:"Needs Author Reply"`    | Check occasionally for replies  |
 | (exclude): Drafts             | `draft:false`                   | Ignore unless requested         |
