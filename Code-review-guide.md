@@ -1,6 +1,12 @@
 > [!TIP]
 > Code reviewing is subjective, these guidelines are ONLY guidelines, use your best judgement
 
+## Audience
+
+This guide is intended for a subset of the [AnkiDroid members](https://github.com/orgs/ankidroid/people) in the 'Reviewer' team.
+
+<!-- https://github.com/orgs/ankidroid/teams/reviewers 404s for non-members (as-of Jan 2026) -->
+
 ## Attitude
 
 BE KIND! Make note of the good things in the PR and say thank you. Reviews are critical by nature, 
