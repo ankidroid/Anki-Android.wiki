@@ -32,8 +32,8 @@ Pull Requests shouldn't make the code worse, but giving contributors a good firs
 | Needs Review                  | `label:"Needs Review"`          |                                 |
 | Needs Second Approval         | `label:"Needs Second Approval"` |                                 |
 | (exclude): My PRs             | `-author:@me`                   |                                 |
-| (exclude): Has Conflicts      | `label:"Has Conflicts"`         | Check occasionally              |
-| (exclude): Needs Author Reply | `label:"Needs Author Reply"`    | Check occasionally for replies  |
+| (exclude): Has Conflicts      | `-label:"Has Conflicts"`        | Check occasionally              |
+| (exclude): Needs Author Reply | `-label:"Needs Author Reply"`   | Check occasionally for replies  |
 | (exclude): Drafts             | `draft:false`                   | Ignore unless requested         |
 | Needs reviewer reply          | `label:"Needs reviewer reply"`  |                                 |
 | Pending Merge                 | `label:"Pending Merge"`         | Normally a reason it's unmerged |
