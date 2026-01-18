@@ -27,7 +27,7 @@
 
 </details>
 
-AnkiDroid has participated in [Google Summer Of Code](https://summerofcode.withgoogle.com/) in [2024](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2024), [2022](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2022); [2021](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2021) and 2020!
+AnkiDroid has participated in [Google Summer Of Code](https://summerofcode.withgoogle.com/) in [2025](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2025), [2024](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2024), [2022](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2022); [2021](https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2021) and 2020!
 
 GSoC is a global program which offers non-experienced contributors (and, historically, post-secondary students) the opportunity to discover and work with open-source organizations. The contributions are supported by a stipend. Contributors work closely with one or more mentors from an open-source organization to implement either a project idea by the organization, or a proposal of their own. You might be interested in our GSoC info pages from previous years: 
 
