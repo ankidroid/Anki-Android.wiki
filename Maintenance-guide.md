@@ -34,6 +34,10 @@ The flow for dependency updates is a circle
 
 If dependabot needs configuration changes (to ignore a dependency or a version), the configuration should be done in the [`.github/dependabot.yaml`](https://github.com/ankidroid/Anki-Android/blob/main/.github/dependabot.yml) file, not via any UI interaction. The difference is that the YAML config is reviewable text while the UI modifies some opaque database and thus is not manageable or reviewable.
 
+## diffing releases
+
+https://github.com/ankidroid/Anki-Android/compare/v2.24.0alpha2...v2.24.0alpha3
+
 ## git bisect
 
 * [8c352ec3de068ef8c42dfd343408afae234b9812](https://github.com/ankidroid/Anki-Android/commit/8c352ec3de068ef8c42dfd343408afae234b9812) needs to be applied if bisecting before 2.19alpha10
