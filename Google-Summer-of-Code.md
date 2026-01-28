@@ -74,6 +74,19 @@ If you're interested in applying to work with AnkiDroid for GSoC, please follow 
 
 [Google - GSoC Timeline](https://developers.google.com/open-source/gsoc/timeline)
 
+## Expectations and Mindset
+
+Google Summer of Code is not something to **crack** or win like a competition.
+Our primary goal is open-source contributions.
+
+We look for contributors who focus on writing good, maintainable code that benefits users
+in the long term. Mentors are here to guide and review rather than step-by-step instructions. 
+You are expected to read documentation, search existing issues, and make a genuine attempt before asking questions.
+
+Communication should be clear, respectful, and mostly public so others can benefit.
+Contribution quality, independence, and long-term mindset matter much more than trying to optimise for GSoC
+selection.
+
 <a name="selection_criteria"/>
 
 ## Selection Criteria
