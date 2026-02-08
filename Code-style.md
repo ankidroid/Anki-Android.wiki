@@ -129,6 +129,26 @@ class MySingletonClass {
 }
 ```
 ## Specific Naming Conventions
+### Files in the resources/layout* folders should use the following prefixes:
+ * When used as the content view for an _Activity_ use the `activity_` prefix:
+```
+AccountActivity => activity_account.xml
+```  
+ * When used as the content view for a _Fragment_ use the `fragment_` prefix:
+```
+AccountFragment.kt => fragment_account.xml
+```
+ * When used as the content of a custom _View_ use the `view_` prefix:
+```
+FlagView.kt => view_flag.xml
+```
+ * When used as the content view of a _Dialog_ use the `dialog_` prefix:
+```
+CreateDeckDialog.kt => dialog_create_deck.xml
+```
+
+Note: If the new file you add doesn't fit in the above categories add it to [the ignore list](https://github.com/ankidroid/Anki-Android/tree/main/lint-rules/src/main/java/com/ichi2/anki/lint/rules/LayoutPrefixDetector.kt) or discuss with maintainers, **do not suppress** the error.
+
 ### String key resources must be all lowercase using underscore to separate words.
 * `<string name="good_example_key">Example value</string>  `// NOT:<DEL> <string name="badExampleKey">Example value</string></del>
 ### XML elements identifiers must be all lowercase using underscore to separate words.
