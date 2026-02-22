@@ -23,3 +23,4 @@ The following pages contain information for people interested in contributing to
 * [[Release procedure|Release-procedure]]
 * [[API documentation|AnkiDroid-API]]
 * [[Database structure|Database-Structure]]
+* [Database structure 2026](https://github.com/ankidroid/Anki-Android/wiki/Database%E2%80%90Structure%E2%80%902026)
