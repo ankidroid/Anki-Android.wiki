@@ -6,6 +6,10 @@ Offline English Japanese dictionary that uses Jim Breen's JMDict (upgraded EDict
 
 Free Japanese dictionary app that works offline and ad-free. It features independent handwriting recognition and a database with 320k+ example sentences, 200k+ words and 6k+ Kanji. Word lists, Kanji stroke order diagrams, Conjugations and more are available. Words and Kanji can be sent to an AnkiDroid deck of your choice, fields and tags can also be preset.
 
+### [AnkiAI-Cards](https://github.com/Deal-overcomer/AnkiAI-Cards)
+
+AnkiAI-Cards is a React Native mobile app for Android that helps you build vocabulary flashcards effortlessly using AI. Enter any word and the app will generate structured definitions, parts of speech, and usage examples via your chosen AI provider. You then review the results, pick which entries to turn into cards, optionally apply cloze deletions, and send them directly into your AnkiDroid deck — all without leaving the app.
+
 ### [AnkiConnect Android](https://github.com/KamWithK/AnkiconnectAndroid)
 
 Unofficial [AnkiConnect](https://git.foosoft.net/alex/anki-connect) support for Android. Allows web browser addons to interact with AnkiDroid via a HTTP API (e.g. [Yomitan](https://yomitan.wiki/) is supported on the Kiwi Browser and Firefox)
