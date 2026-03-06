@@ -1,1 +1,0 @@
-https://github.com/ankidroid/Anki-Android.wiki.git
