@@ -36,10 +36,10 @@ The flow for dependency updates is a circle
 
 <summary>Handling package.json/yarn.lock conflicts</summary>
 
-> * Rebase locally until it stops with conflict
-> * Run `yarn install` locally (which rebuilds the lock)
-> * Amend the updated files into the commit which the rebase stopped on
-> * Continue the rebase
+* Rebase locally onto `main` until it stops with a conflict
+* Run `yarn install` locally (which rebuilds the lock)
+* Amend the updated files into the commit which the rebase stopped on
+* Continue the rebase
 
 **on `yarn.lock`**
 > `yarn.lock` is just a rendering of the current install based on `package.json`, so once `package.json` is fixed (or if it is simply "good to go" already), "rendering" a new lockfile is almost an afterthought
