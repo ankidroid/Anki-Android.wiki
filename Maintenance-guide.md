@@ -32,6 +32,23 @@ The flow for dependency updates is a circle
 - the locally up-to-date dependency updates branch will be force-pushed back to the github `dependency-updates` branch
 - the cycle repeats: dependabot makes PRs to the `dependency-updates` branch, etc
 
+<details>
+
+<summary>Handling package.json/yarn.lock conflicts</summary>
+
+> * Rebase locally until it stops with conflict
+> * Run `yarn install` locally (which rebuilds the lock)
+> * Amend the updated files into the commit which the rebase stopped on
+> * Continue the rebase
+
+**on `yarn.lock`**
+> `yarn.lock` is just a rendering of the current install based on `package.json`, so once `package.json` is fixed (or if it is simply "good to go" already), "rendering" a new lockfile is almost an afterthought
+> I like to have it committed for reference as semver means deps can "slip" in a range and there are sometimes problems, but I don't consider it some semantically-informative thing
+
+-- Mike
+
+</details>
+
 If dependabot needs configuration changes (to ignore a dependency or a version), the configuration should be done in the [`.github/dependabot.yaml`](https://github.com/ankidroid/Anki-Android/blob/main/.github/dependabot.yml) file, not via any UI interaction. The difference is that the YAML config is reviewable text while the UI modifies some opaque database and thus is not manageable or reviewable.
 
 ## diffing releases
