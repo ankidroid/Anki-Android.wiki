@@ -51,6 +51,10 @@ A video player, reading aid, dictionary and card creation toolkit with features 
 
 Auto segregate Japanese text (kanji, katakana, hiragana), get the translation and show furigana above kanji. Can export to AnkiDroid.
 
+### [Manatan](https://manatan.com)
+
+Watch anime or read manga, light novels, and EPUBs with quick OCR/subtitle lookup in multiple languages. Supports exporting to Anki.
+
 ### [Nordict](https://github.com/vitkyrka/nordict)
 
 App with a learner-friendly interface to Swedish and Danish dictionaries. It also has varying degrees of support for various French, Portuguese, and Spanish dictionaries. AnkiDroid integration is one of the main features.  Flashcards can be created directly from the app, with one meaning per flashcard.  Images can be added to the card from Google Image Search, and JavaScript is used to display a subset of the embedded images and example sentences on the front.  The pronunciation audio from the dictionary is embedded in the flashcard.
