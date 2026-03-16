@@ -59,6 +59,10 @@ AnkiDroid's opt-in crash reporting uses the internet.
 
 Some of the screens, like Statistics and Deck options, are loaded by accessing a local server using the `127.0.0.1` address
 
+On some devices and operating systems (for example Xiaomi devices or GrapheneOS), users can manually disable Internet access for apps. Disabling this permission can break AnkiDroid’s internal localhost-based functionality.
+
+If localhost access is unavailable, AnkiDroid will show a non-blocking information screen explaining why Internet access is required and guiding the user to the system settings to re-enable the permission.
+
 ## SYSTEM TOOLS
 
 ## HARDWARE CONTROLS
