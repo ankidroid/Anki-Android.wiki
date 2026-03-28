@@ -90,5 +90,17 @@ You can find the meanings of these terms for your language [here](https://transl
   * Menu > Preferences (1st item) > Language (6th item) > Language (1st item)
   * Select the language you want
 
+## Testing your changes
+
+AnkiDroid regularly releases alpha builds with your changes: https://github.com/ankidroid/Anki-Android/releases
+
+* Select the latest release (typically an alpha build)
+* Expand 'Assets'
+* Select 'Parallel.A'
+
+Parallel.A installs alongside your 'stable' AnkiDroid installation. 
+
+If your stable AnkiDroid version comes from outside the Play Store, it is recommended that you change 'Settings - AnkiDroid Directory' on your main collection from `/storage/emulated/0/AnkiDroid` to `/storage/emulated/0/AnkiDroidStable` to ensure that a new installation of an alpha will not affect your stable collection. Our alphas are generally stable, so this is an extreme precaution.
+
 ## Translating the AnkiDroid manual
 The source for the AnkiDroid manual can be found on the [ankidroiddocs github page](https://github.com/ankidroid/ankidroiddocs). The manual is written in a plain text markup language called [asciidoctor](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/) which is very easy to use. The asciidoctor file is called "manual.txt" and it can be compiled to html by following the [instructions in the ankidroiddocs repository](https://github.com/ankidroid/ankidroiddocs).
