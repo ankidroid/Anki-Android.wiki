@@ -1,9 +1,5 @@
 ## Workflows
 
-### 🌐 Sync Translations
-
-- Wait at least _30 minutes_ before triggering a re-sync, due to Crowdin limits.
-
 ## Localization Administration
 Updating the main strings from Git to Crowdin is a pretty delicate thing. Uploading an empty string.xml for instance would delete all translations. And uploading changed strings delete as well all translations. This is the desired behavior in most cases, but when just some English typos are corrected this shouldn't destroy all translations.
 
