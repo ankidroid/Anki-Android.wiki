@@ -18,6 +18,10 @@ Unofficial [AnkiConnect](https://git.foosoft.net/alex/anki-connect) support for 
 
 Extension app designed to enhance AnkiDroid's functionality. It currently offers convenient access to AnkiDroid's Card Practicing feature via permanent notifications with no need to open the app itself. It's planned to add home screen and lock screen widgets to practice cards.
 
+### [AnkiHeat - Customizable Homescreen Widgets](https://play.google.com/store/apps/details?id=com.ankiheat.widget)
+
+A beautiful heatmap widget that lives on your home screen. Connect AnkiDroid once, study like normal, and watch your progress fill in day by day.
+
 ### [Chimahon](https://github.com/sohilsayed/chimahon)
 
 Chimahon is a language-learning-focused manga reader fork in the Mihon ecosystem. It keeps the core reading experience while adding study-friendly workflows like dictionary import and lookup, OCR-assisted text capture in the reader, and Anki card creation for vocabulary mining.
