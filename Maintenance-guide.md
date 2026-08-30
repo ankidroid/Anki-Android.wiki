@@ -154,3 +154,9 @@ diff --git a/settings.gradle.kts b/settings.gradle.kts
 1. Download and extract `z-proguard-mappings.tar.gz` from the relevant build in [Releases](https://github.com/ankidroid/Anki-Android/releases)
 2. Run `retrace`
     * macOS command: `pbpaste | "${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/retrace" "/Users/davidallison/Downloads/proguard-ad-2-23-a6/build/outputs/mapping/fullRelease/mapping.txt" | sed "1d" | pbcopy`
+
+## Wiki Admin
+
+```sh
+git clone https://github.com/ankidroid/Anki-Android.wiki.git
+```
