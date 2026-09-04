@@ -280,11 +280,11 @@ Due to technical reasons, loading an image using `src="//"` without specifying `
 
 Please edit the card and add `https`. For example, change:
 
-`<img src="//upload.wikimedia.org/wikipedia/commons/thumb/5/50/6.1_Russian_road_sign.svg/50px-6.1_Russian_road_sign.svg.png" />`
+`<img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/RU_road_sign_6.1.svg/60px-RU_road_sign_6.1.svg.png" />`
 
 to
 
-`<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/6.1_Russian_road_sign.svg/50px-6.1_Russian_road_sign.svg.png" />`
+`<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/RU_road_sign_6.1.svg/60px-RU_road_sign_6.1.svg.png" />`
 
 
 ### Why don't I get notifications?
