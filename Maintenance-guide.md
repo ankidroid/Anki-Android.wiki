@@ -18,15 +18,15 @@ Ensure there are no failures in the [unit test workflow](https://github.com/anki
 
 Monitor dependabot PRs that come in against the `dependency-updates` branch.
 
-The flow for dependency updates is a circle 
+Ongoing: Dependabot opens PRs targeting [`dependency-updates`](https://github.com/ankidroid/Anki-Android/tree/dependency-updates). If they pass CI and look good, a maintainer merges them into that branch (keeping the individual Dependabot commits for now). Leave `dependency-updates` alone between batch landings — there is no post-merge sync back from `main`.
 
-- dependabot makes PRs to [the `dependency-updates` branch](https://github.com/ankidroid/Anki-Android/tree/dependency-updates)
-- if they pass CI and look good, a maintainer will merge them to the dependency branch
-- periodically a maintainer will [make a PR](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+dependency+updates) to the main development branch from the `dependency-updates` branch (now with a few dependency updates, most likely)
-- if the PR to the main development branch passes, typically it will be squash-merged to main development branch
-- the maintainer will take a local clone of the `dependency-updates` branch, rebase it to the main development branch
-- the locally up-to-date dependency updates branch will be force-pushed back to the github `dependency-updates` branch
-- the cycle repeats: dependabot makes PRs to the `dependency-updates` branch, etc
+When it is time to land a batch on `main`:
+
+1. Locally rebase `dependency-updates` onto current `main`. Git should skip the previous batch commit as already applied (same patch-id / empty replay). Only new Dependabot commits remain.
+2. Squash those remaining commits **on `dependency-updates`** into one commit. Start the message with a batch title (e.g. `Dependency Updates YYYYMMDD`), then append each included commit’s full subject and body in chronological order. Force-push to `dependency-updates` (`git push --force-with-lease`).
+3. Open or refresh the [batch PR](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+dependency+updates) from `dependency-updates` → `main`, then enable auto-merge so it uses the **normal merge queue**. Do **not** squash-merge via the GitHub UI into `main` — the branch is already one commit with the desired message, and the UI is poor at preserving it.
+
+That terminates the batch. After it lands, leave `dependency-updates` as-is. The next batch starts again at step 1.
 
 <details>
 
