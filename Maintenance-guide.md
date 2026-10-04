@@ -20,11 +20,15 @@ Monitor dependabot PRs that come in against the `dependency-updates` branch.
 
 Ongoing: Dependabot opens PRs targeting [`dependency-updates`](https://github.com/ankidroid/Anki-Android/tree/dependency-updates). If they pass CI and look good, a maintainer merges them into that branch (keeping the individual Dependabot commits for now). Leave `dependency-updates` alone between batch landings — there is no post-merge sync back from `main`.
 
-When it is time to land a batch on `main`:
+### Make a new dependency PR (batch to `main`)
 
-1. Locally rebase `dependency-updates` onto current `main`. Git should skip the previous batch commit as already applied (same patch-id / empty replay). Only new Dependabot commits remain.
-2. Squash those remaining commits **on `dependency-updates`** into one commit. Start the message with a batch title (e.g. `Dependency Updates YYYYMMDD`), then append each included commit’s full subject and body in chronological order. Force-push to `dependency-updates` (`git push --force-with-lease`).
-3. Open or refresh the [batch PR](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+dependency+updates) from `dependency-updates` → `main`, then enable auto-merge so it uses the **normal merge queue**. Do **not** squash-merge via the GitHub UI into `main` — the branch is already one commit with the desired message, and the UI is poor at preserving it.
+Agent-ready checklist. Title the PR `Dependency updates YYYYMMDD` (today’s date).
+
+1. **Rebase** `dependency-updates` onto current `main` and force-push (`git push --force-with-lease`). Git should skip the previous batch commit as already applied (same patch-id / empty replay). Only new Dependabot commits should remain. Do **not** squash yet — keep commits separate so a bad bump can still be dropped easily.
+2. **Open a draft PR** from `dependency-updates` → `main` (or update the existing [batch PR](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+dependency+updates) back to draft if needed). Apply the `squash-merge` label (required while the PR still has multiple commits).
+3. **Monitor CI** on that draft until it is green. If something fails, fix or drop the offending Dependabot commit(s) on `dependency-updates`, force-push, and wait for CI again.
+4. **Squash locally** on `dependency-updates` into one commit. Start the message with `Dependency Updates YYYYMMDD`, then append each included commit’s full subject and body in chronological order. Force-push to `dependency-updates` (`git push --force-with-lease`).
+5. **Undraft** the PR, remove the `squash-merge` label, then enable auto-merge so it uses the **normal merge queue**. Do **not** squash-merge via the GitHub UI into `main` — the branch is already one commit with the desired message, and the UI is poor at preserving it.
 
 That terminates the batch. After it lands, leave `dependency-updates` as-is. The next batch starts again at step 1.
 
