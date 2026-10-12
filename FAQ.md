@@ -20,6 +20,8 @@ We always build what we call "parallel" versions of our releases that install si
 ### Is there a version for Android Wear?
 Yes, there is an open source 3rd party app called [AnkiWear for AnkiDroid](https://github.com/wlky/AnkiDroid-Wear) that offers support for Android Wear.
 
+For Garmin watches, there is also an open source 3rd party app called [Garmanki](https://github.com/sypianski/garmanki): an Android companion app ([Google Play](https://play.google.com/store/apps/details?id=dev.sypianski.garmanki)) that sends your due AnkiDroid cards to a Connect IQ watch app. See [Third-Party Apps](Third-Party-Apps) for details.
+
 # Using AnkiDroid
 ### Is there a manual?
 Yes, tap the "Help" item in the side drawer in AnkiDroid to open the manual on your device, or you can open it directly [here](http://ankidroid.org/manual.html)
