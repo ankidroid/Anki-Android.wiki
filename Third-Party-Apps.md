@@ -35,6 +35,10 @@ Developed while taking Chinese Mandarin classes, Mandarin Assistant lets you ann
 
 A Japanese reading tool that overlays furigana on text on the phone's screen, either overlaid directly on top of other apps like web pages or e-readers, or via the phone's camera for reading physical books, street signs, restaurant menus, etc. It features a built-in dictionary with one-tap Anki integration, allowing new vocabulary words to be sent directly to an AnkiDroid deck.
 
+### [Garmanki](https://github.com/sypianski/garmanki)
+
+Unofficial, open source client for Garmin watches (45 models). An Android companion app reads your due cards through AnkiDroid's API and sends them over Bluetooth to a small Connect IQ watch app; you rate cards with the watch buttons or touchscreen and the answers go back to AnkiDroid. Scheduling stays in AnkiDroid, which keeps syncing with AnkiWeb as usual. Text only (no images or audio) and Latin script only for now. Available on [Google Play](https://play.google.com/store/apps/details?id=dev.sypianski.garmanki) and the [Connect IQ Store](https://apps.garmin.com/apps/f3cb31bc-f5d9-4818-b730-4c67e98e3b7a).
+
 ### [GlyphAnki](https://github.com/R0uli078/GlyphAnki)
 
 Extension app designed to enhance AnkiDroid's functionality. It currently allows reviewing AnkiDroid decks via the Nothing Phone (3) GlyphMatrix using the volume buttons, without needing to look at the screen. It supports Japanese and Chinese cards, HTML content, and optional audio playback.
