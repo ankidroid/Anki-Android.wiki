@@ -22,6 +22,10 @@ Extension app designed to enhance AnkiDroid's functionality. It currently offers
 
 A beautiful heatmap widget that lives on your home screen. Connect AnkiDroid once, study like normal, and watch your progress fill in day by day.
 
+### [AnkiMCP](https://github.com/ankimcp/ankidroid-mcp)
+
+Lets AI assistants that support MCP, such as Claude, work with your AnkiDroid collection: list decks, search, add and edit notes, tags and note types, and run AI-guided review sessions. Works through the AnkiMCP tunnel from anywhere, or without an account over your local Wi-Fi with Claude Desktop or Claude Code. Uses AnkiDroid's official ContentProvider API. Open source; currently in closed testing on Google Play ([sign up](https://docs.google.com/forms/d/e/1FAIpQLSfif8EwvBu4R-CNPC66bK9z7fA89sdBBa4td_n0n3iQrFMoNg/viewform)).
+
 ### [Chimahon](https://github.com/sohilsayed/chimahon)
 
 Chimahon is a language-learning-focused manga reader fork in the Mihon ecosystem. It keeps the core reading experience while adding study-friendly workflows like dictionary import and lookup, OCR-assisted text capture in the reader, and Anki card creation for vocabulary mining.
