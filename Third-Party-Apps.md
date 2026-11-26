@@ -104,3 +104,7 @@ An app that allows you to create and add flashcards to AnkiDroid containing a hu
 ### [Vocabulens: Vocabulary](https://play.google.com/store/apps/details?id=com.iwsocorp.vobynotes)
 
 Vocabulens is a vocabulary learning app designed to help users capture, understand, and retain new words efficiently. It allows users to save words from text scanning or manual input, look up definitions and examples using free dictionary sources, and organize vocabulary into personal notes. Vocabulens supports offline access, making it easy to review words anytime. Users can turn their vocabulary into flashcards and export them to AnkiDroid. With Duolingo–style practice and simple sharing features, Vocabulens helps learners build vocabulary consistently and effectively without distraction.
+
+### [Wristcards](https://wristcards.sappening.eu)
+
+Spaced-repetition flashcards for Garmin watches (115 models), on Android or iPhone. Import a deck exported from AnkiDroid or Anki (.apkg, cloze notes included) or a CSV on the website, link the watch with a short code, and review offline: grade with two buttons or Anki's four (Again, Hard, Good, Easy), with reminders on the watch. Scheduling is FSRS on the Wristcards server. Arabic, Hebrew, Thai, Chinese, Japanese, Korean and other scripts are supported. Free on the [Connect IQ Store](https://apps.garmin.com/apps/7ab577c1-95d6-409a-b054-9620b3c270a1).
